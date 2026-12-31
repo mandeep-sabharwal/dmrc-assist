@@ -1,0 +1,447 @@
+Shaheed Sthal (New Bus Adda)|Red|Hindon River|1
+Hindon River|Red|Shaheed Sthal (New Bus Adda)|2
+Hindon River|Red|Arthala|1
+Arthala|Red|Hindon River|2
+Arthala|Red|Mohan Nagar|1
+Mohan Nagar|Red|Arthala|2
+Mohan Nagar|Red|Shyam Park|1
+Shyam Park|Red|Mohan Nagar|2
+Shyam Park|Red|Major Mohit Sharma Rajendra Nagar|1
+Major Mohit Sharma Rajendra Nagar|Red|Shyam Park|2
+Major Mohit Sharma Rajendra Nagar|Red|Raj Bagh|1
+Raj Bagh|Red|Major Mohit Sharma Rajendra Nagar|2
+Raj Bagh|Red|Shaheed Nagar|1
+Shaheed Nagar|Red|Raj Bagh|2
+Shaheed Nagar|Red|Dilshad Garden|1
+Dilshad Garden|Red|Shaheed Nagar|2
+Dilshad Garden|Red|Jhilmil|1
+Jhilmil|Red|Dilshad Garden|2
+Jhilmil|Red|Mansarovar Park|1
+Mansarovar Park|Red|Jhilmil|2
+Mansarovar Park|Red|Shahdara|1
+Shahdara|Red|Mansarovar Park|2
+Shahdara|Red|Welcome|1
+Welcome|Red|Shahdara|2
+Welcome|Red|Seelampur|1
+Seelampur|Red|Welcome|2
+Seelampur|Red|Shastri Park|1
+Shastri Park|Red|Seelampur|2
+Shastri Park|Red|Kashmere Gate|1
+Kashmere Gate|Red|Shastri Park|4
+Kashmere Gate|Red|Tis Hazari|3
+Tis Hazari|Red|Kashmere Gate|2
+Tis Hazari|Red|Pulbangash|1
+Pulbangash|Red|Tis Hazari|2
+Pulbangash|Red|Pratap Nagar|1
+Pratap Nagar|Red|Pulbangash|2
+Pratap Nagar|Red|Shastri Nagar|1
+Shastri Nagar|Red|Pratap Nagar|2
+Shastri Nagar|Red|Inderlok|1
+Inderlok|Red|Shastri Nagar|2
+Inderlok|Red|Kanhaiya Nagar|1
+Kanhaiya Nagar|Red|Inderlok|2
+Kanhaiya Nagar|Red|Keshav Puram|1
+Keshav Puram|Red|Kanhaiya Nagar|2
+Keshav Puram|Red|Netaji Subhash Place|1
+Netaji Subhash Place|Red|Keshav Puram|2
+Netaji Subhash Place|Red|Kohat Enclave|1
+Kohat Enclave|Red|Netaji Subhash Place|2
+Kohat Enclave|Red|Madhuban Chowk|1
+Madhuban Chowk|Red|Kohat Enclave|2
+Madhuban Chowk|Red|Rohini East|1
+Rohini East|Red|Madhuban Chowk|2
+Rohini East|Red|Rohini West|1
+Rohini West|Red|Rohini East|2
+Rohini West|Red|Rithala|1
+Rithala|Red|Rohini West|2
+Samaypur Badli|Yellow|Rohini Sector 18, 19|1
+Jahangirpuri|Yellow|Adarsh Nagar|1
+Adarsh Nagar|Yellow|Jahangirpuri|2
+Adarsh Nagar|Yellow|Azadpur|1
+Azadpur|Yellow|Adarsh Nagar|2
+Azadpur|Yellow|Model Town|1
+Model Town|Yellow|Azadpur|2
+Model Town|Yellow|Guru Tegh Bahadur Nagar|1
+Guru Tegh Bahadur Nagar|Yellow|Model Town|2
+Guru Tegh Bahadur Nagar|Yellow|Vishwavidyalaya|1
+Vishwavidyalaya|Yellow|Guru Tegh Bahadur Nagar|2
+Vishwavidyalaya|Yellow|Vidhan Sabha|1
+Vidhan Sabha|Yellow|Vishwavidyalaya|2
+Vidhan Sabha|Yellow|Civil Lines|1
+Civil Lines|Yellow|Vidhan Sabha|2
+Civil Lines|Yellow|Kashmere Gate|1
+Kashmere Gate|Yellow|Civil Lines|2
+Chandni Chowk|Yellow|Kashmere Gate|2
+Chandni Chowk|Yellow|Chawri Bazar|1
+Chawri Bazar|Yellow|Chandni Chowk|2
+Chawri Bazar|Yellow|New Delhi|1
+New Delhi|Yellow|Chawri Bazar|2
+New Delhi|Yellow|Rajiv Chowk|1
+Rajiv Chowk|Yellow|New Delhi|2
+Rajiv Chowk|Yellow|Patel Chowk|1
+Patel Chowk|Yellow|Rajiv Chowk|2
+Patel Chowk|Yellow|Central Secretariat|1
+Central Secretariat|Yellow|Patel Chowk|2
+Central Secretariat|Yellow|Seva Teerth|1
+Seva Teerth|Yellow|Central Secretariat|2
+Seva Teerth|Yellow|Lok Kalyan Marg|1
+Lok Kalyan Marg|Yellow|Seva Teerth|2
+Lok Kalyan Marg|Yellow|Jor Bagh|1
+Jor Bagh|Yellow|Lok Kalyan Marg|2
+Jor Bagh|Yellow|Dilli Haat - INA|1
+Dilli Haat - INA|Yellow|Jor Bagh|2
+Dilli Haat - INA|Yellow|AIIMS|1
+AIIMS|Yellow|Dilli Haat - INA|2
+AIIMS|Yellow|Green Park|1
+Green Park|Yellow|AIIMS|2
+Green Park|Yellow|Hauz Khas|1
+Hauz Khas|Yellow|Green Park|2
+Hauz Khas|Yellow|Malviya Nagar|1
+Malviya Nagar|Yellow|Hauz Khas|2
+Malviya Nagar|Yellow|Saket|1
+Saket|Yellow|Malviya Nagar|2
+Saket|Yellow|Qutab Minar|1
+Qutab Minar|Yellow|Saket|2
+Qutab Minar|Yellow|Chhatarpur|1
+Chhatarpur|Yellow|Qutab Minar|2
+Chhatarpur|Yellow|Sultanpur|1
+Sultanpur|Yellow|Chhatarpur|2
+Sultanpur|Yellow|Ghitorni|1
+Ghitorni|Yellow|Sultanpur|2
+Ghitorni|Yellow|Arjan Garh|1
+Arjan Garh|Yellow|Ghitorni|2
+Arjan Garh|Yellow|Guru Dronacharya|1
+Guru Dronacharya|Yellow|Arjan Garh|2
+Guru Dronacharya|Yellow|Sikanderpur|1
+Sikanderpur|Yellow|Guru Dronacharya|2
+Sikanderpur|Yellow|MG Road|1
+MG Road|Yellow|Sikanderpur|2
+MG Road|Yellow|IFFCO Chowk|1
+IFFCO Chowk|Yellow|MG Road|2
+IFFCO Chowk|Yellow|Millennium City Centre Gurugram|1
+Millennium City Centre Gurugram|Yellow|IFFCO Chowk|2
+Dwarka Sector 21|Blue|Dwarka Sector 8|1
+Dwarka Sector 8|Blue|Dwarka Sector 21|2
+Dwarka Sector 8|Blue|Dwarka Sector 9|1
+Dwarka Sector 9|Blue|Dwarka Sector 8|2
+Dwarka Sector 9|Blue|Dwarka Sector 10|1
+Dwarka Sector 10|Blue|Dwarka Sector 9|2
+Dwarka Sector 10|Blue|Dwarka Sector 11|1
+Dwarka Sector 11|Blue|Dwarka Sector 10|2
+Dwarka Sector 11|Blue|Dwarka Sector 12|1
+Dwarka Sector 12|Blue|Dwarka Sector 13|1
+Dwarka Sector 13|Blue|Dwarka Sector 12|2
+Dwarka Sector 13|Blue|Dwarka Sector 14|1
+Dwarka Sector 14|Blue|Dwarka Sector 13|2
+Dwarka Sector 14|Blue|Dwarka|1
+Dwarka|Blue|Dwarka Sector 14|2
+Dwarka|Blue|Dwarka Mor|1
+Dwarka Mor|Blue|Dwarka|2
+Dwarka Mor|Blue|Nawada|1
+Nawada|Blue|Dwarka Mor|2
+Nawada|Blue|Uttam Nagar West|1
+Uttam Nagar West|Blue|Nawada|2
+Uttam Nagar West|Blue|Uttam Nagar East|1
+Uttam Nagar East|Blue|Uttam Nagar West|2
+Uttam Nagar East|Blue|Janakpuri West|1
+Janakpuri West|Blue|Janakpuri East|1
+Janakpuri East|Blue|Janakpuri West|2
+Janakpuri East|Blue|Tilak Nagar|1
+Tilak Nagar|Blue|Janakpuri East|2
+Subhash Nagar|Blue|Tilak Nagar|2
+Subhash Nagar|Blue|Tagore Garden|1
+Tagore Garden|Blue|Subhash Nagar|2
+Tagore Garden|Blue|Rajouri Garden|1
+Rajouri Garden|Blue|Tagore Garden|2
+Rajouri Garden|Blue|Ramesh Nagar|1
+Ramesh Nagar|Blue|Rajouri Garden|2
+Ramesh Nagar|Blue|Moti Nagar|1
+Moti Nagar|Blue|Ramesh Nagar|2
+Moti Nagar|Blue|Kirti Nagar|1
+Kirti Nagar|Blue|Moti Nagar|2
+Kirti Nagar|Blue|Shadipur|1
+Shadipur|Blue|Kirti Nagar|2
+Shadipur|Blue|Patel Nagar|1
+Patel Nagar|Blue|Shadipur|2
+Patel Nagar|Blue|Rajendra Place|1
+Rajendra Place|Blue|Patel Nagar|2
+Rajendra Place|Blue|Karol Bagh|1
+Karol Bagh|Blue|Rajendra Place|2
+Karol Bagh|Blue|Jhandewalan|1
+Jhandewalan|Blue|Karol Bagh|2
+Jhandewalan|Blue|Ramakrishna Ashram Marg|1
+Ramakrishna Ashram Marg|Blue|Jhandewalan|2
+Ramakrishna Ashram Marg|Blue|Rajiv Chowk|1
+Rajiv Chowk|Blue|Ramakrishna Ashram Marg|4
+Rajiv Chowk|Blue|Barakhamba Road|3
+Mandi House|Blue|Barakhamba Road|2
+Mandi House|Blue|Supreme Court|1
+Supreme Court|Blue|Mandi House|2
+Supreme Court|Blue|Indraprastha|1
+Indraprastha|Blue|Supreme Court|2
+Yamuna Bank|Blue|Indraprastha|4
+Yamuna Bank|Blue|Akshardham|1
+Mayur Vihar-I|Blue|Akshardham|2
+Mayur Vihar-I|Blue|Mayur Vihar Extension|1
+Mayur Vihar Extension|Blue|Mayur Vihar-I|2
+Mayur Vihar Extension|Blue|New Ashok Nagar|1
+New Ashok Nagar|Blue|Mayur Vihar Extension|2
+New Ashok Nagar|Blue|Noida Sector 15|1
+Noida Sector 15|Blue|New Ashok Nagar|2
+Noida Sector 15|Blue|Noida Sector 16|1
+Noida Sector 16|Blue|Noida Sector 15|2
+Noida Sector 16|Blue|Noida Sector 18|1
+Noida Sector 18|Blue|Noida Sector 16|2
+Noida Sector 18|Blue|Botanical Garden|1
+Botanical Garden|Blue|Noida Sector 18|2
+Botanical Garden|Blue|Golf Course|1
+Golf Course|Blue|Botanical Garden|2
+Golf Course|Blue|Noida City Centre|1
+Noida City Centre|Blue|Golf Course|2
+Noida City Centre|Blue|Noida Sector 34|1
+Noida Sector 34|Blue|Noida City Centre|2
+Noida Sector 34|Blue|Noida Sector 52|1
+Noida Sector 52|Blue|Noida Sector 34|2
+Noida Sector 52|Blue|Noida Sector 61|1
+Noida Sector 61|Blue|Noida Sector 52|2
+Noida Sector 61|Blue|Noida Sector 59|1
+Noida Sector 59|Blue|Noida Sector 61|2
+Noida Sector 59|Blue|Noida Sector 62|1
+Noida Sector 62|Blue|Noida Sector 59|2
+Noida Sector 62|Blue|Noida Electronic City|1
+Noida Electronic City|Blue|Noida Sector 62|2
+Yamuna Bank|Blue|Laxmi Nagar|3
+Laxmi Nagar|Blue|Yamuna Bank|2
+Laxmi Nagar|Blue|Nirman Vihar|1
+Nirman Vihar|Blue|Laxmi Nagar|2
+Nirman Vihar|Blue|Preet Vihar|1
+Preet Vihar|Blue|Nirman Vihar|2
+Preet Vihar|Blue|Karkarduma|1
+Karkarduma|Blue|Preet Vihar|2
+Karkarduma|Blue|Anand Vihar|1
+Anand Vihar|Blue|Karkarduma|2
+Anand Vihar|Blue|Kaushambi|1
+Kaushambi|Blue|Anand Vihar|2
+Kaushambi|Blue|Vaishali|1
+Vaishali|Blue|Kaushambi|2
+Inderlok|Green|Ashok Park Main|3
+Ashok Park Main|Green|Inderlok|2
+Ashok Park Main|Green|Punjabi Bagh East|1
+Shivaji Park|Green|Madipur|1
+Madipur|Green|Shivaji Park|2
+Madipur|Green|Paschim Vihar East|1
+Paschim Vihar East|Green|Madipur|2
+Paschim Vihar East|Green|Paschim Vihar West|1
+Paschim Vihar West|Green|Paschim Vihar East|2
+Paschim Vihar West|Green|Peeragarhi|1
+Peeragarhi|Green|Paschim Vihar West|2
+Peeragarhi|Green|Udyog Nagar|1
+Udyog Nagar|Green|Peeragarhi|2
+Udyog Nagar|Green|Maharaja Surajmal Stadium|1
+Maharaja Surajmal Stadium|Green|Udyog Nagar|2
+Maharaja Surajmal Stadium|Green|Nangloi|1
+Nangloi|Green|Maharaja Surajmal Stadium|2
+Nangloi|Green|Nangloi Railway Station|1
+Nangloi Railway Station|Green|Nangloi|2
+Nangloi Railway Station|Green|Rajdhani Park|1
+Rajdhani Park|Green|Nangloi Railway Station|2
+Rajdhani Park|Green|Mundka|1
+Mundka|Green|Rajdhani Park|2
+Mundka|Green|Mundka Industrial Area|1
+Mundka Industrial Area|Green|Mundka|2
+Mundka Industrial Area|Green|Ghevra|1
+Ghevra|Green|Mundka Industrial Area|2
+Ghevra|Green|Tikri Kalan|1
+Tikri Kalan|Green|Ghevra|2
+Tikri Kalan|Green|Tikri Border|1
+Tikri Border|Green|Tikri Kalan|2
+Tikri Border|Green|Pandit Shree Ram Sharma|1
+Pandit Shree Ram Sharma|Green|Tikri Border|2
+Pandit Shree Ram Sharma|Green|Bahadurgarh City|1
+Bahadurgarh City|Green|Pandit Shree Ram Sharma|2
+Bahadurgarh City|Green|Brigadier Hoshiyar Singh|1
+Brigadier Hoshiyar Singh|Green|Bahadurgarh City|2
+Kirti Nagar|Green|Satguru Ram Singh Marg|3
+Satguru Ram Singh Marg|Green|Kirti Nagar|3
+Satguru Ram Singh Marg|Green|Ashok Park Main|4
+Ashok Park Main|Green|Satguru Ram Singh Marg|1
+Kashmere Gate|Violet|Lal Qila|5
+Lal Qila|Violet|Jama Masjid|1
+Jama Masjid|Violet|Lal Qila|2
+Jama Masjid|Violet|Delhi Gate|1
+Delhi Gate|Violet|Jama Masjid|2
+Delhi Gate|Violet|ITO|1
+ITO|Violet|Delhi Gate|2
+ITO|Violet|Mandi House|1
+Mandi House|Violet|ITO|4
+Mandi House|Violet|Janpath|3
+Janpath|Violet|Mandi House|2
+Janpath|Violet|Central Secretariat|1
+Central Secretariat|Violet|Janpath|4
+Central Secretariat|Violet|Khan Market|3
+Khan Market|Violet|Central Secretariat|2
+Khan Market|Violet|Jawaharlal Nehru Stadium|1
+Jawaharlal Nehru Stadium|Violet|Khan Market|2
+Jawaharlal Nehru Stadium|Violet|Jangpura|1
+Jangpura|Violet|Jawaharlal Nehru Stadium|2
+Jangpura|Violet|Lajpat Nagar|1
+Lajpat Nagar|Violet|Jangpura|2
+Lajpat Nagar|Violet|Moolchand|1
+Moolchand|Violet|Lajpat Nagar|2
+Moolchand|Violet|Kailash Colony|1
+Kailash Colony|Violet|Moolchand|2
+Kailash Colony|Violet|Nehru Place|1
+Nehru Place|Violet|Kailash Colony|2
+Nehru Place|Violet|Kalkaji Mandir|1
+Kalkaji Mandir|Violet|Nehru Place|2
+Kalkaji Mandir|Violet|Govindpuri|1
+Govindpuri|Violet|Kalkaji Mandir|2
+Harkesh Nagar Okhla|Violet|Govindpuri|2
+Jasola Apollo|Violet|Harkesh Nagar Okhla|2
+Jasola Apollo|Violet|Sarita Vihar|1
+Sarita Vihar|Violet|Jasola Apollo|2
+Sarita Vihar|Violet|Mohan Estate|1
+Mohan Estate|Violet|Sarita Vihar|2
+Mohan Estate|Violet|Tughlakabad Station|1
+Tughlakabad Station|Violet|Mohan Estate|2
+Tughlakabad Station|Violet|Badarpur Border|1
+Badarpur Border|Violet|Tughlakabad Station|2
+Badarpur Border|Violet|Sarai|1
+Sarai|Violet|Badarpur Border|2
+Sarai|Violet|NHPC Chowk|1
+NHPC Chowk|Violet|Sarai|2
+NHPC Chowk|Violet|Mewla Maharajpur|1
+Mewla Maharajpur|Violet|NHPC Chowk|2
+Mewla Maharajpur|Violet|Sector 28|1
+Sector 28|Violet|Mewla Maharajpur|2
+Sector 28|Violet|Badkhal Mor|1
+Badkhal Mor|Violet|Sector 28|2
+Badkhal Mor|Violet|Old Faridabad|1
+Old Faridabad|Violet|Badkhal Mor|2
+Old Faridabad|Violet|Neelam Chowk Ajronda|1
+Neelam Chowk Ajronda|Violet|Old Faridabad|2
+Neelam Chowk Ajronda|Violet|Bata Chowk|1
+Bata Chowk|Violet|Neelam Chowk Ajronda|2
+Bata Chowk|Violet|Escorts Mujesar|1
+Escorts Mujesar|Violet|Bata Chowk|2
+Escorts Mujesar|Violet|Sant Surdas (Sihi)|1
+Sant Surdas (Sihi)|Violet|Escorts Mujesar|2
+Sant Surdas (Sihi)|Violet|Raja Nahar Singh (Ballabhgarh)|1
+Raja Nahar Singh (Ballabhgarh)|Violet|Sant Surdas (Sihi)|2
+Maujpur - Babarpur|Pink|Jaffrabad|2
+Azadpur|Pink|Majlis Park|4
+Azadpur|Pink|Shalimar Bagh|3
+Shalimar Bagh|Pink|Netaji Subhash Place|1
+Netaji Subhash Place|Pink|Shalimar Bagh|4
+Netaji Subhash Place|Pink|Shakurpur|3
+Shakurpur|Pink|Netaji Subhash Place|2
+Punjabi Bagh West|Pink|Shakurpur|2
+Punjabi Bagh West|Pink|ESI - Basaidarapur|1
+ESI - Basaidarapur|Pink|Punjabi Bagh West|2
+ESI - Basaidarapur|Pink|Rajouri Garden|1
+Rajouri Garden|Pink|ESI - Basaidarapur|4
+Rajouri Garden|Pink|Mayapuri|3
+Mayapuri|Pink|Rajouri Garden|2
+Mayapuri|Pink|Naraina Vihar|1
+Naraina Vihar|Pink|Mayapuri|2
+Naraina Vihar|Pink|Delhi Cantonment|1
+Delhi Cantonment|Pink|Naraina Vihar|2
+Delhi Cantonment|Pink|Durgabai Deshmukh South Campus|1
+Durgabai Deshmukh South Campus|Pink|Delhi Cantonment|2
+Durgabai Deshmukh South Campus|Pink|Sir M. Vishweshwaraiah Moti Bagh|1
+Sir M. Vishweshwaraiah Moti Bagh|Pink|Durgabai Deshmukh South Campus|2
+Sir M. Vishweshwaraiah Moti Bagh|Pink|Bhikaji Cama Place|1
+Bhikaji Cama Place|Pink|Sir M. Vishweshwaraiah Moti Bagh|2
+Bhikaji Cama Place|Pink|Sarojini Nagar|1
+Sarojini Nagar|Pink|Bhikaji Cama Place|2
+Sarojini Nagar|Pink|Dilli Haat - INA|1
+Dilli Haat - INA|Pink|Sarojini Nagar|4
+Dilli Haat - INA|Pink|South Extension|3
+South Extension|Pink|Dilli Haat - INA|2
+South Extension|Pink|Lajpat Nagar|1
+Lajpat Nagar|Pink|South Extension|4
+Lajpat Nagar|Pink|Vinobapuri|3
+Vinobapuri|Pink|Lajpat Nagar|2
+Vinobapuri|Pink|Ashram|1
+Mayur Vihar-I|Pink|Sarai Kale Khan - Nizamuddin|4
+Shree Ram Mandir Mayur Vihar|Pink|Mayur Vihar-I|1
+Trilokpuri - Sanjay Lake|Pink|East Vinod Nagar - Mayur Vihar-II|1
+East Vinod Nagar - Mayur Vihar-II|Pink|Trilokpuri - Sanjay Lake|2
+East Vinod Nagar - Mayur Vihar-II|Pink|Mandawali - West Vinod Nagar|1
+Mandawali - West Vinod Nagar|Pink|East Vinod Nagar - Mayur Vihar-II|2
+Mandawali - West Vinod Nagar|Pink|IP Extension|1
+IP Extension|Pink|Mandawali - West Vinod Nagar|2
+IP Extension|Pink|Anand Vihar|1
+Anand Vihar|Pink|IP Extension|4
+Anand Vihar|Pink|Karkarduma|2
+Karkarduma|Pink|Anand Vihar|1
+Karkarduma|Pink|Karkarduma Court|3
+Karkarduma Court|Pink|Karkarduma|2
+Karkarduma Court|Pink|Krishna Nagar|1
+Krishna Nagar|Pink|Karkarduma Court|2
+Krishna Nagar|Pink|East Azad Nagar|1
+East Azad Nagar|Pink|Krishna Nagar|2
+East Azad Nagar|Pink|Welcome|1
+Welcome|Pink|East Azad Nagar|4
+Welcome|Pink|Jaffrabad|3
+Jaffrabad|Pink|Welcome|2
+Jaffrabad|Pink|Maujpur - Babarpur|1
+Maujpur - Babarpur|Pink|Gokulpuri|1
+Gokulpuri|Pink|Maujpur - Babarpur|2
+Gokulpuri|Pink|Johri Enclave|1
+Johri Enclave|Pink|Gokulpuri|2
+Johri Enclave|Pink|Shiv Vihar|1
+Botanical Garden|Magenta|Okhla Bird Sanctuary|4
+Okhla Bird Sanctuary|Magenta|Botanical Garden|1
+Okhla Bird Sanctuary|Magenta|Kalindi Kunj|2
+Kalindi Kunj|Magenta|Okhla Bird Sanctuary|1
+Kalindi Kunj|Magenta|Jasola Vihar Shaheen Bagh|2
+Jasola Vihar Shaheen Bagh|Magenta|Kalindi Kunj|1
+Jasola Vihar Shaheen Bagh|Magenta|Okhla Vihar|2
+Okhla Vihar|Magenta|Jasola Vihar Shaheen Bagh|1
+Okhla Vihar|Magenta|Jamia Millia Islamia|2
+Jamia Millia Islamia|Magenta|Okhla Vihar|1
+Jamia Millia Islamia|Magenta|Sukhdev Vihar|2
+Sukhdev Vihar|Magenta|Jamia Millia Islamia|1
+Sukhdev Vihar|Magenta|Okhla NSIC|2
+Okhla NSIC|Magenta|Sukhdev Vihar|1
+Okhla NSIC|Magenta|Kalkaji Mandir|2
+Kalkaji Mandir|Magenta|Okhla NSIC|3
+Nehru Enclave|Magenta|Kalkaji Mandir|1
+Nehru Enclave|Magenta|Greater Kailash|2
+Greater Kailash|Magenta|Nehru Enclave|1
+Greater Kailash|Magenta|Chirag Delhi|2
+Chirag Delhi|Magenta|Greater Kailash|1
+Chirag Delhi|Magenta|Panchsheel Park|2
+Panchsheel Park|Magenta|Chirag Delhi|1
+Panchsheel Park|Magenta|Hauz Khas|2
+Hauz Khas|Magenta|Panchsheel Park|3
+Hauz Khas|Magenta|IIT|4
+IIT|Magenta|Hauz Khas|1
+IIT|Magenta|R. K. Puram|2
+R. K. Puram|Magenta|IIT|1
+R. K. Puram|Magenta|Munirka|2
+Munirka|Magenta|R. K. Puram|1
+Munirka|Magenta|Vasant Vihar|2
+Vasant Vihar|Magenta|Munirka|1
+Vasant Vihar|Magenta|Shankar Vihar|2
+Shankar Vihar|Magenta|Vasant Vihar|1
+Shankar Vihar|Magenta|Terminal 1-IGI Airport|2
+Terminal 1-IGI Airport|Magenta|Shankar Vihar|1
+Terminal 1-IGI Airport|Magenta|Sadar Bazar Cantonment|2
+Sadar Bazar Cantonment|Magenta|Terminal 1-IGI Airport|1
+Sadar Bazar Cantonment|Magenta|Palam|2
+Palam|Magenta|Sadar Bazar Cantonment|1
+Palam|Magenta|Dashrathpuri|2
+Dashrathpuri|Magenta|Palam|1
+Dashrathpuri|Magenta|Dabri Mor - Janakpuri South|2
+Dabri Mor - Janakpuri South|Magenta|Dashrathpuri|1
+Dabri Mor - Janakpuri South|Magenta|Janakpuri West|2
+Janakpuri West|Magenta|Dabri Mor - Janakpuri South|3
+Dwarka|Grey|Nangli|5
+Nangli|Grey|Dwarka|2
+Najafgarh|Grey|Nangli|2
+New Delhi|Airport Express|Shivaji Stadium|2
+Shivaji Stadium|Airport Express|New Delhi|1
+Indira Gandhi International Airport|Airport Express|Dwarka Sector 21|2
+Dwarka Sector 21|Airport Express|Indira Gandhi International Airport|3

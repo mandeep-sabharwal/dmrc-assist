@@ -1,0 +1,17 @@
+plugins { id "com.android.application" }
+
+android {
+    namespace "com.dmrcassist.app"
+    compileSdk 34
+    defaultConfig {
+        applicationId "com.dmrcassist.app"
+        minSdk 21
+        targetSdk 34
+        versionCode 10
+        versionName "2.4"
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}

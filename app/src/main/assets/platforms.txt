@@ -1,0 +1,80 @@
+# station|line|next station in that direction|platform   (source: Wikipedia station pages, Dec 2026)
+Rajiv Chowk|Yellow|Patel Chowk|1
+Rajiv Chowk|Yellow|New Delhi|2
+Rajiv Chowk|Blue|Barakhamba Road|3
+Rajiv Chowk|Blue|Ramakrishna Ashram Marg|4
+Central Secretariat|Yellow|Seva Teerth|1
+Central Secretariat|Yellow|Patel Chowk|2
+Central Secretariat|Violet|Khan Market|3
+Central Secretariat|Violet|Janpath|4
+Mandi House|Blue|Supreme Court|1
+Mandi House|Blue|Barakhamba Road|2
+Mandi House|Violet|Janpath|3
+Mandi House|Violet|ITO|4
+Kashmere Gate|Yellow|Chandni Chowk|1
+Kashmere Gate|Yellow|Civil Lines|2
+Kashmere Gate|Red|Tis Hazari|3
+Kashmere Gate|Red|Shastri Park|4
+Kashmere Gate|Violet|Lal Qila|5
+Hauz Khas|Yellow|Malviya Nagar|1
+Hauz Khas|Yellow|Green Park|2
+Hauz Khas|Magenta|Panchsheel Park|3
+Hauz Khas|Magenta|IIT|4
+Botanical Garden|Blue|Golf Course|1
+Botanical Garden|Blue|Noida Sector 18|2
+Botanical Garden|Magenta|Okhla Bird Sanctuary|4
+Kirti Nagar|Blue|Shadipur|1
+Kirti Nagar|Blue|Moti Nagar|2
+Kirti Nagar|Green|Satguru Ram Singh Marg|3
+Inderlok|Red|Kanhaiya Nagar|1
+Inderlok|Red|Shastri Nagar|2
+Inderlok|Green|Ashok Park Main|3 or 4
+Janakpuri West|Blue|Janakpuri East|1
+Janakpuri West|Blue|Uttam Nagar East|2
+Janakpuri West|Magenta|Dabri Mor - Janakpuri South|3
+Janakpuri West|Magenta|Krishna Park Extension|4
+Rajouri Garden|Blue|Ramesh Nagar|1
+Rajouri Garden|Blue|Tagore Garden|2
+Rajouri Garden|Pink|Mayapuri|3
+Rajouri Garden|Pink|ESI - Basaidarapur|4
+Dilli Haat - INA|Yellow|AIIMS|1
+Dilli Haat - INA|Yellow|Jor Bagh|2
+Dilli Haat - INA|Pink|South Extension|3
+Dilli Haat - INA|Pink|Sarojini Nagar|4
+Lajpat Nagar|Violet|Moolchand|1
+Lajpat Nagar|Violet|Jangpura|2
+Lajpat Nagar|Pink|Vinobapuri|3
+Lajpat Nagar|Pink|South Extension|4
+Kalkaji Mandir|Violet|Govindpuri|1
+Kalkaji Mandir|Violet|Nehru Place|2
+Kalkaji Mandir|Magenta|Okhla NSIC|3
+Kalkaji Mandir|Magenta|Nehru Enclave|4
+Azadpur|Yellow|Model Town|1
+Azadpur|Yellow|Adarsh Nagar|2
+Azadpur|Pink|Shalimar Bagh|3
+Azadpur|Pink|Majlis Park|4
+Netaji Subhash Place|Red|Kohat Enclave|1
+Netaji Subhash Place|Red|Keshav Puram|2
+Netaji Subhash Place|Pink|Shakurpur|3
+Netaji Subhash Place|Pink|Shalimar Bagh|4
+Anand Vihar|Blue|Kaushambi|1
+Anand Vihar|Blue|Karkarduma|2
+Anand Vihar|Pink|Karkarduma|3
+Anand Vihar|Pink|IP Extension|4
+Welcome|Red|Seelampur|1
+Welcome|Red|Shahdara|2
+Welcome|Pink|Jaffrabad|3
+Welcome|Pink|East Azad Nagar|4
+Mayur Vihar-I|Blue|Mayur Vihar Extension|1
+Mayur Vihar-I|Blue|Akshardham|2
+Mayur Vihar-I|Pink|Shree Ram Mandir Mayur Vihar|3
+Mayur Vihar-I|Pink|Sarai Kale Khan - Nizamuddin|4
+Karkarduma|Blue|Anand Vihar|1
+Karkarduma|Blue|Preet Vihar|2
+Karkarduma|Pink|Karkarduma Court|3
+Karkarduma|Pink|Anand Vihar|4
+Yamuna Bank|Blue|Akshardham|1
+Yamuna Bank|Blue|Indraprastha|2 or 4
+Yamuna Bank|Blue|Laxmi Nagar|3
+Ashok Park Main|Green|Punjabi Bagh East|1
+Ashok Park Main|Green|Inderlok|2

@@ -1,0 +1,1081 @@
+train|Shaheed Sthal (New Bus Adda)|Red|Hindon River|5:30|-
+train|Hindon River|Red|Shaheed Sthal (New Bus Adda)|5:50|-
+train|Hindon River|Red|Arthala|5:32|-
+train|Arthala|Red|Hindon River|5:47|-
+train|Arthala|Red|Mohan Nagar|5:35|-
+train|Mohan Nagar|Red|Arthala|5:45|-
+train|Mohan Nagar|Red|Shyam Park|5:37|-
+train|Shyam Park|Red|Mohan Nagar|5:42|-
+train|Shyam Park|Red|Major Mohit Sharma Rajendra Nagar|5:40|-
+train|Major Mohit Sharma Rajendra Nagar|Red|Shyam Park|5:39|-
+train|Major Mohit Sharma Rajendra Nagar|Red|Raj Bagh|5:42|-
+train|Raj Bagh|Red|Major Mohit Sharma Rajendra Nagar|5:37|-
+train|Raj Bagh|Red|Shaheed Nagar|5:45|-
+train|Shaheed Nagar|Red|Raj Bagh|5:34|-
+train|Shaheed Nagar|Red|Dilshad Garden|5:47|-
+train|Dilshad Garden|Red|Shaheed Nagar|5:32|-
+train|Dilshad Garden|Red|Jhilmil|5:30|23:00
+train|Jhilmil|Red|Dilshad Garden|5:29|23:44
+train|Jhilmil|Red|Mansarovar Park|5:32|23:02
+train|Mansarovar Park|Red|Jhilmil|5:27|23:43
+train|Mansarovar Park|Red|Shahdara|5:34|23:04
+train|Shahdara|Red|Mansarovar Park|5:25|23:40
+train|Shahdara|Red|Welcome|5:37|23:07
+train|Welcome|Red|Shahdara|5:30|23:37
+train|Welcome|Red|Seelampur|5:40|23:10
+train|Seelampur|Red|Welcome|5:28|23:35
+train|Seelampur|Red|Shastri Park|5:42|23:12
+train|Shastri Park|Red|Seelampur|6:02|23:32
+train|Shastri Park|Red|Kashmere Gate|5:45|23:15
+train|Kashmere Gate|Red|Shastri Park|5:59|23:29
+train|Kashmere Gate|Red|Tis Hazari|5:05|23:16
+train|Tis Hazari|Red|Kashmere Gate|5:56|23:30
+train|Tis Hazari|Red|Pulbangash|5:07|23:18
+train|Pulbangash|Red|Tis Hazari|5:53|23:27
+train|Pulbangash|Red|Pratap Nagar|5:10|23:21
+train|Pratap Nagar|Red|Pulbangash|5:51|23:25
+train|Pratap Nagar|Red|Shastri Nagar|5:12|23:23
+train|Shastri Nagar|Red|Pratap Nagar|5:48|23:22
+train|Shastri Nagar|Red|Inderlok|5:15|23:26
+train|Inderlok|Red|Shastri Nagar|5:45|23:19
+train|Inderlok|Red|Kanhaiya Nagar|5:18|23:27
+train|Kanhaiya Nagar|Red|Inderlok|5:42|23:18
+train|Kanhaiya Nagar|Red|Keshav Puram|5:20|23:29
+train|Keshav Puram|Red|Kanhaiya Nagar|5:40|23:16
+train|Keshav Puram|Red|Netaji Subhash Place|5:22|23:31
+train|Netaji Subhash Place|Red|Keshav Puram|5:37|23:13
+train|Netaji Subhash Place|Red|Kohat Enclave|5:25|23:34
+train|Kohat Enclave|Red|Netaji Subhash Place|5:35|23:11
+train|Kohat Enclave|Red|Madhuban Chowk|5:28|23:37
+train|Madhuban Chowk|Red|Kohat Enclave|5:32|23:08
+train|Madhuban Chowk|Red|Rohini East|5:30|23:39
+train|Rohini East|Red|Madhuban Chowk|5:30|23:06
+train|Rohini East|Red|Rohini West|5:33|23:41
+train|Rohini West|Red|Rohini East|5:27|23:03
+train|Rohini West|Red|Rithala|5:35|23:44
+train|Rithala|Red|Rohini West|5:25|23:01
+train|Samaypur Badli|Yellow|Rohini Sector 18, 19|5:50|-
+train|Rohini Sector 18, 19|Yellow|Samaypur Badli|6:07|-
+train|Rohini Sector 18, 19|Yellow|Haiderpur Badli Mor|5:53|-
+train|Haiderpur Badli Mor|Yellow|Rohini Sector 18, 19|6:04|-
+train|Haiderpur Badli Mor|Yellow|Jahangirpuri|5:57|-
+train|Jahangirpuri|Yellow|Haiderpur Badli Mor|6:02|-
+train|Jahangirpuri|Yellow|Adarsh Nagar|6:00|23:00
+train|Adarsh Nagar|Yellow|Jahangirpuri|6:00|0:18
+train|Adarsh Nagar|Yellow|Azadpur|6:02|23:02
+train|Azadpur|Yellow|Adarsh Nagar|5:57|0:15
+train|Azadpur|Yellow|Model Town|6:05|23:05
+train|Model Town|Yellow|Azadpur|5:55|0:13
+train|Model Town|Yellow|Guru Tegh Bahadur Nagar|6:07|23:08
+train|Guru Tegh Bahadur Nagar|Yellow|Model Town|5:53|0:10
+train|Guru Tegh Bahadur Nagar|Yellow|Vishwavidyalaya|6:10|23:11
+train|Vishwavidyalaya|Yellow|Guru Tegh Bahadur Nagar|5:52|0:08
+train|Vishwavidyalaya|Yellow|Vidhan Sabha|5:00|23:10
+train|Vidhan Sabha|Yellow|Vishwavidyalaya|5:49|0:08
+train|Vidhan Sabha|Yellow|Civil Lines|5:02|23:12
+train|Civil Lines|Yellow|Vidhan Sabha|5:47|0:05
+train|Civil Lines|Yellow|Kashmere Gate|5:05|23:15
+train|Kashmere Gate|Yellow|Civil Lines|5:45|23:17
+train|Chandni Chowk|Yellow|Kashmere Gate|5:42|0:01
+train|Chandni Chowk|Yellow|Chawri Bazar|5:10|23:19
+train|Chawri Bazar|Yellow|Chandni Chowk|5:40|23:57
+train|Chawri Bazar|Yellow|New Delhi|5:12|23:22
+train|New Delhi|Yellow|Chawri Bazar|5:37|23:54
+train|New Delhi|Yellow|Rajiv Chowk|5:15|23:25
+train|Rajiv Chowk|Yellow|New Delhi|5:35|23:52
+train|Rajiv Chowk|Yellow|Patel Chowk|5:18|23:27
+train|Patel Chowk|Yellow|Rajiv Chowk|5:32|23:49
+train|Patel Chowk|Yellow|Central Secretariat|5:20|23:29
+train|Central Secretariat|Yellow|Patel Chowk|5:29|23:47
+train|Central Secretariat|Yellow|Seva Teerth|5:22|23:27
+train|Seva Teerth|Yellow|Central Secretariat|5:27|23:52
+train|Seva Teerth|Yellow|Lok Kalyan Marg|5:24|23:29
+train|Lok Kalyan Marg|Yellow|Seva Teerth|5:24|23:48
+train|Lok Kalyan Marg|Yellow|Jor Bagh|5:27|23:32
+train|Jor Bagh|Yellow|Lok Kalyan Marg|5:22|23:45
+train|Jor Bagh|Yellow|Dilli Haat - INA|5:29|23:35
+train|Dilli Haat - INA|Yellow|Jor Bagh|5:19|23:41
+train|Dilli Haat - INA|Yellow|AIIMS|5:32|23:37
+train|AIIMS|Yellow|Dilli Haat - INA|5:17|23:39
+train|AIIMS|Yellow|Green Park|5:34|23:40
+train|Green Park|Yellow|AIIMS|5:15|23:37
+train|Green Park|Yellow|Hauz Khas|5:37|23:43
+train|Hauz Khas|Yellow|Green Park|5:29|23:33
+train|Hauz Khas|Yellow|Malviya Nagar|5:40|23:46
+train|Malviya Nagar|Yellow|Hauz Khas|5:26|23:31
+train|Malviya Nagar|Yellow|Saket|5:43|23:49
+train|Saket|Yellow|Malviya Nagar|5:23|23:28
+train|Saket|Yellow|Qutab Minar|5:46|23:52
+train|Qutab Minar|Yellow|Saket|5:20|23:25
+train|Qutab Minar|Yellow|Chhatarpur|5:49|23:55
+train|Chhatarpur|Yellow|Qutab Minar|5:17|23:22
+train|Chhatarpur|Yellow|Sultanpur|5:52|23:58
+train|Sultanpur|Yellow|Chhatarpur|5:15|23:19
+train|Sultanpur|Yellow|Ghitorni|5:42|0:01
+train|Ghitorni|Yellow|Sultanpur|6:03|23:16
+train|Ghitorni|Yellow|Arjan Garh|5:44|0:03
+train|Arjan Garh|Yellow|Ghitorni|5:59|23:13
+train|Arjan Garh|Yellow|Guru Dronacharya|5:47|0:07
+train|Guru Dronacharya|Yellow|Arjan Garh|5:55|23:11
+train|Guru Dronacharya|Yellow|Sikanderpur|5:50|0:11
+train|Sikanderpur|Yellow|Guru Dronacharya|5:53|23:08
+train|Sikanderpur|Yellow|MG Road|5:52|0:14
+train|MG Road|Yellow|Sikanderpur|5:50|23:05
+train|MG Road|Yellow|IFFCO Chowk|5:55|0:17
+train|IFFCO Chowk|Yellow|MG Road|5:47|23:03
+train|IFFCO Chowk|Yellow|Millennium City Centre Gurugram|5:57|0:20
+train|Millennium City Centre Gurugram|Yellow|IFFCO Chowk|5:45|23:00
+train|Dwarka Sector 21|Blue|Dwarka Sector 8|6:00|22:22
+train|Dwarka Sector 8|Blue|Dwarka Sector 21|5:52|0:35
+train|Dwarka Sector 8|Blue|Dwarka Sector 9|6:03|22:24
+train|Dwarka Sector 9|Blue|Dwarka Sector 8|5:49|0:32
+train|Dwarka Sector 9|Blue|Dwarka Sector 10|6:05|22:26
+train|Dwarka Sector 10|Blue|Dwarka Sector 9|5:47|0:30
+train|Dwarka Sector 10|Blue|Dwarka Sector 11|6:08|22:29
+train|Dwarka Sector 11|Blue|Dwarka Sector 10|5:44|0:28
+train|Dwarka Sector 11|Blue|Dwarka Sector 12|6:11|22:31
+train|Dwarka Sector 12|Blue|Dwarka Sector 13|6:13|22:33
+train|Dwarka Sector 13|Blue|Dwarka Sector 12|5:40|0:23
+train|Dwarka Sector 13|Blue|Dwarka Sector 14|6:16|22:36
+train|Dwarka Sector 14|Blue|Dwarka Sector 13|5:38|0:21
+train|Dwarka Sector 14|Blue|Dwarka|6:18|22:38
+train|Dwarka|Blue|Dwarka Sector 14|5:35|0:19
+train|Dwarka|Blue|Dwarka Mor|5:00|22:40
+train|Dwarka Mor|Blue|Dwarka|6:09|0:24
+train|Dwarka Mor|Blue|Nawada|5:02|22:42
+train|Nawada|Blue|Dwarka Mor|6:07|0:22
+train|Nawada|Blue|Uttam Nagar West|5:04|22:44
+train|Uttam Nagar West|Blue|Nawada|6:04|0:19
+train|Uttam Nagar West|Blue|Uttam Nagar East|5:06|22:46
+train|Uttam Nagar East|Blue|Uttam Nagar West|6:02|0:17
+train|Uttam Nagar East|Blue|Janakpuri West|5:08|22:49
+train|Janakpuri West|Blue|Janakpuri East|5:10|22:51
+train|Janakpuri East|Blue|Janakpuri West|6:12|0:12
+train|Janakpuri East|Blue|Tilak Nagar|5:12|22:53
+train|Tilak Nagar|Blue|Janakpuri East|6:10|0:10
+train|Subhash Nagar|Blue|Tilak Nagar|6:07|0:07
+train|Subhash Nagar|Blue|Tagore Garden|5:16|22:57
+train|Tagore Garden|Blue|Subhash Nagar|6:04|0:05
+train|Tagore Garden|Blue|Rajouri Garden|5:18|22:59
+train|Rajouri Garden|Blue|Tagore Garden|6:02|0:02
+train|Rajouri Garden|Blue|Ramesh Nagar|5:20|23:02
+train|Ramesh Nagar|Blue|Rajouri Garden|5:59|-
+train|Ramesh Nagar|Blue|Moti Nagar|5:22|23:04
+train|Moti Nagar|Blue|Ramesh Nagar|5:57|23:57
+train|Moti Nagar|Blue|Kirti Nagar|5:24|23:07
+train|Kirti Nagar|Blue|Moti Nagar|5:55|23:55
+train|Kirti Nagar|Blue|Shadipur|5:26|23:09
+train|Shadipur|Blue|Kirti Nagar|6:04|23:52
+train|Shadipur|Blue|Patel Nagar|5:28|23:11
+train|Patel Nagar|Blue|Shadipur|6:02|23:50
+train|Patel Nagar|Blue|Rajendra Place|5:30|23:13
+train|Rajendra Place|Blue|Patel Nagar|5:59|23:47
+train|Rajendra Place|Blue|Karol Bagh|5:32|23:16
+train|Karol Bagh|Blue|Rajendra Place|5:57|23:45
+train|Karol Bagh|Blue|Jhandewalan|5:34|23:18
+train|Jhandewalan|Blue|Karol Bagh|5:54|23:42
+train|Jhandewalan|Blue|Ramakrishna Ashram Marg|5:36|23:21
+train|Ramakrishna Ashram Marg|Blue|Jhandewalan|5:51|23:40
+train|Ramakrishna Ashram Marg|Blue|Rajiv Chowk|5:38|23:22
+train|Rajiv Chowk|Blue|Ramakrishna Ashram Marg|5:49|23:38
+train|Rajiv Chowk|Blue|Barakhamba Road|5:41|23:23
+train|Barakhamba Road|Blue|Rajiv Chowk|5:47|23:45
+train|Barakhamba Road|Blue|Mandi House|5:42|23:25
+train|Mandi House|Blue|Barakhamba Road|5:44|23:43
+train|Mandi House|Blue|Supreme Court|5:44|23:28
+train|Supreme Court|Blue|Mandi House|5:42|23:40
+train|Supreme Court|Blue|Indraprastha|5:46|23:31
+train|Indraprastha|Blue|Supreme Court|5:40|23:38
+train|Yamuna Bank|Blue|Indraprastha|5:47|-
+train|Yamuna Bank|Blue|Akshardham|5:51|23:36
+train|Mayur Vihar-I|Blue|Akshardham|6:02|23:28
+train|Mayur Vihar-I|Blue|Mayur Vihar Extension|5:22|23:42
+train|Mayur Vihar Extension|Blue|Mayur Vihar-I|5:59|23:25
+train|Mayur Vihar Extension|Blue|New Ashok Nagar|5:25|23:44
+train|New Ashok Nagar|Blue|Mayur Vihar Extension|5:57|23:22
+train|New Ashok Nagar|Blue|Noida Sector 15|5:27|23:47
+train|Noida Sector 15|Blue|New Ashok Nagar|5:54|23:19
+train|Noida Sector 15|Blue|Noida Sector 16|5:29|23:50
+train|Noida Sector 16|Blue|Noida Sector 15|5:51|23:16
+train|Noida Sector 16|Blue|Noida Sector 18|5:31|23:53
+train|Noida Sector 18|Blue|Noida Sector 16|5:48|23:13
+train|Noida Sector 18|Blue|Botanical Garden|5:33|23:56
+train|Botanical Garden|Blue|Noida Sector 18|5:46|23:10
+train|Botanical Garden|Blue|Golf Course|5:35|23:59
+train|Golf Course|Blue|Botanical Garden|5:43|23:08
+train|Golf Course|Blue|Noida City Centre|5:38|0:02
+train|Noida City Centre|Blue|Golf Course|5:40|23:05
+train|Noida City Centre|Blue|Noida Sector 34|5:40|-
+train|Noida Sector 34|Blue|Noida City Centre|5:57|22:50
+train|Noida Sector 34|Blue|Noida Sector 52|5:42|22:50
+train|Noida Sector 52|Blue|Noida Sector 34|5:55|22:50
+train|Noida Sector 52|Blue|Noida Sector 61|5:45|22:50
+train|Noida Sector 61|Blue|Noida Sector 52|5:47|22:51
+train|Noida Sector 61|Blue|Noida Sector 59|5:54|22:51
+train|Noida Sector 59|Blue|Noida Sector 61|5:50|22:51
+train|Noida Sector 59|Blue|Noida Sector 62|5:51|22:51
+train|Noida Sector 62|Blue|Noida Sector 59|5:52|22:52
+train|Noida Sector 62|Blue|Noida Electronic City|5:48|22:52
+train|Noida Electronic City|Blue|Noida Sector 62|5:45|22:51
+train|Yamuna Bank|Blue|Laxmi Nagar|5:47|23:18
+train|Laxmi Nagar|Blue|Yamuna Bank|6:00|23:22
+train|Laxmi Nagar|Blue|Nirman Vihar|5:50|23:20
+train|Nirman Vihar|Blue|Laxmi Nagar|6:13|23:19
+train|Nirman Vihar|Blue|Preet Vihar|5:53|23:23
+train|Preet Vihar|Blue|Nirman Vihar|6:10|23:16
+train|Preet Vihar|Blue|Karkarduma|5:55|23:25
+train|Karkarduma|Blue|Preet Vihar|6:07|23:13
+train|Karkarduma|Blue|Anand Vihar|5:58|23:28
+train|Anand Vihar|Blue|Karkarduma|6:05|23:10
+train|Anand Vihar|Blue|Kaushambi|6:00|23:31
+train|Kaushambi|Blue|Anand Vihar|6:03|23:08
+train|Kaushambi|Blue|Vaishali|6:03|23:34
+train|Vaishali|Blue|Kaushambi|6:00|23:05
+train|Inderlok|Green|Ashok Park Main|6:00|23:30
+train|Ashok Park Main|Green|Inderlok|5:47|23:31
+train|Ashok Park Main|Green|Punjabi Bagh East|6:04|23:34
+train|Shivaji Park|Green|Madipur|6:09|23:40
+train|Madipur|Green|Shivaji Park|5:41|23:22
+train|Madipur|Green|Paschim Vihar East|6:11|23:43
+train|Paschim Vihar East|Green|Madipur|5:39|23:19
+train|Paschim Vihar East|Green|Paschim Vihar West|6:13|23:45
+train|Paschim Vihar West|Green|Paschim Vihar East|5:37|23:17
+train|Paschim Vihar West|Green|Peeragarhi|6:00|23:47
+train|Peeragarhi|Green|Paschim Vihar West|5:36|23:15
+train|Peeragarhi|Green|Udyog Nagar|6:02|23:50
+train|Udyog Nagar|Green|Peeragarhi|5:34|23:12
+train|Udyog Nagar|Green|Maharaja Surajmal Stadium|6:05|23:53
+train|Maharaja Surajmal Stadium|Green|Udyog Nagar|5:32|23:10
+train|Maharaja Surajmal Stadium|Green|Nangloi|6:07|23:55
+train|Nangloi|Green|Maharaja Surajmal Stadium|5:30|23:07
+train|Nangloi|Green|Nangloi Railway Station|6:09|23:57
+train|Nangloi Railway Station|Green|Nangloi|5:29|23:05
+train|Nangloi Railway Station|Green|Rajdhani Park|6:11|23:59
+train|Rajdhani Park|Green|Nangloi Railway Station|5:27|23:02
+train|Rajdhani Park|Green|Mundka|6:14|0:02
+train|Mundka|Green|Rajdhani Park|5:25|23:00
+train|Mundka|Green|Mundka Industrial Area|5:45|-
+train|Mundka Industrial Area|Green|Mundka|6:25|22:02
+train|Mundka Industrial Area|Green|Ghevra|5:48|22:02
+train|Ghevra|Green|Mundka Industrial Area|6:22|22:03
+train|Ghevra|Green|Tikri Kalan|5:52|22:03
+train|Tikri Kalan|Green|Ghevra|6:19|22:04
+train|Tikri Kalan|Green|Tikri Border|5:55|22:04
+train|Tikri Border|Green|Tikri Kalan|6:17|22:05
+train|Tikri Border|Green|Pandit Shree Ram Sharma|5:58|22:05
+train|Pandit Shree Ram Sharma|Green|Tikri Border|6:15|22:05
+train|Pandit Shree Ram Sharma|Green|Bahadurgarh City|6:01|22:05
+train|Bahadurgarh City|Green|Pandit Shree Ram Sharma|6:12|22:06
+train|Bahadurgarh City|Green|Brigadier Hoshiyar Singh|6:05|22:06
+train|Brigadier Hoshiyar Singh|Green|Bahadurgarh City|6:10|22:08
+train|Kirti Nagar|Green|Satguru Ram Singh Marg|6:00|23:30
+train|Satguru Ram Singh Marg|Green|Kirti Nagar|5:43|23:33
+train|Satguru Ram Singh Marg|Green|Ashok Park Main|6:03|23:33
+train|Ashok Park Main|Green|Satguru Ram Singh Marg|5:39|23:30
+train|Kashmere Gate|Violet|Lal Qila|6:00|-
+train|Lal Qila|Violet|Jama Masjid|6:03|-
+train|Jama Masjid|Violet|Lal Qila|5:49|-
+train|Jama Masjid|Violet|Delhi Gate|6:05|-
+train|Delhi Gate|Violet|Jama Masjid|5:46|-
+train|Delhi Gate|Violet|ITO|6:08|-
+train|ITO|Violet|Delhi Gate|5:44|-
+train|ITO|Violet|Mandi House|6:11|-
+train|Mandi House|Violet|ITO|5:44|-
+train|Mandi House|Violet|Janpath|6:13|-
+train|Janpath|Violet|Mandi House|5:38|-
+train|Janpath|Violet|Central Secretariat|6:17|-
+train|Central Secretariat|Violet|Janpath|5:29|-
+train|Central Secretariat|Violet|Khan Market|6:00|23:30
+train|Khan Market|Violet|Central Secretariat|5:32|23:33
+train|Khan Market|Violet|Jawaharlal Nehru Stadium|6:03|22:57
+train|Jawaharlal Nehru Stadium|Violet|Khan Market|5:29|23:29
+train|Jawaharlal Nehru Stadium|Violet|Jangpura|6:06|23:01
+train|Jangpura|Violet|Jawaharlal Nehru Stadium|5:27|23:26
+train|Jangpura|Violet|Lajpat Nagar|6:08|23:04
+train|Lajpat Nagar|Violet|Jangpura|5:24|23:23
+train|Lajpat Nagar|Violet|Moolchand|6:11|23:07
+train|Moolchand|Violet|Lajpat Nagar|5:21|23:20
+train|Moolchand|Violet|Kailash Colony|6:13|23:10
+train|Kailash Colony|Violet|Moolchand|5:19|23:17
+train|Kailash Colony|Violet|Nehru Place|6:16|23:13
+train|Nehru Place|Violet|Kailash Colony|5:16|23:14
+train|Nehru Place|Violet|Kalkaji Mandir|6:00|23:16
+train|Kalkaji Mandir|Violet|Nehru Place|5:14|23:11
+train|Kalkaji Mandir|Violet|Govindpuri|6:02|23:19
+train|Govindpuri|Violet|Kalkaji Mandir|5:12|23:08
+train|Harkesh Nagar Okhla|Violet|Govindpuri|5:09|23:05
+train|Jasola Apollo|Violet|Harkesh Nagar Okhla|5:07|23:02
+train|Jasola Apollo|Violet|Sarita Vihar|6:09|23:28
+train|Sarita Vihar|Violet|Jasola Apollo|5:05|23:00
+train|Sarita Vihar|Violet|Mohan Estate|5:10|23:33
+train|Mohan Estate|Violet|Sarita Vihar|6:06|22:47
+train|Mohan Estate|Violet|Tughlakabad Station|5:12|23:35
+train|Tughlakabad Station|Violet|Mohan Estate|6:03|22:51
+train|Tughlakabad Station|Violet|Badarpur Border|5:15|23:39
+train|Badarpur Border|Violet|Tughlakabad Station|6:00|22:45
+train|Badarpur Border|Violet|Sarai|5:18|-
+train|Sarai|Violet|Badarpur Border|6:09|-
+train|Sarai|Violet|NHPC Chowk|5:21|-
+train|NHPC Chowk|Violet|Sarai|6:05|-
+train|NHPC Chowk|Violet|Mewla Maharajpur|5:25|-
+train|Mewla Maharajpur|Violet|NHPC Chowk|6:03|-
+train|Mewla Maharajpur|Violet|Sector 28|5:27|-
+train|Sector 28|Violet|Mewla Maharajpur|6:00|-
+train|Sector 28|Violet|Badkhal Mor|5:29|-
+train|Badkhal Mor|Violet|Sector 28|5:58|-
+train|Badkhal Mor|Violet|Old Faridabad|5:32|-
+train|Old Faridabad|Violet|Badkhal Mor|5:55|-
+train|Old Faridabad|Violet|Neelam Chowk Ajronda|5:20|-
+train|Neelam Chowk Ajronda|Violet|Old Faridabad|5:52|-
+train|Neelam Chowk Ajronda|Violet|Bata Chowk|5:22|-
+train|Bata Chowk|Violet|Neelam Chowk Ajronda|5:50|-
+train|Bata Chowk|Violet|Escorts Mujesar|5:25|-
+train|Escorts Mujesar|Violet|Bata Chowk|5:48|23:23
+train|Escorts Mujesar|Violet|Sant Surdas (Sihi)|5:28|23:23
+train|Sant Surdas (Sihi)|Violet|Escorts Mujesar|5:44|22:01
+train|Sant Surdas (Sihi)|Violet|Raja Nahar Singh (Ballabhgarh)|5:31|22:01
+train|Raja Nahar Singh (Ballabhgarh)|Violet|Sant Surdas (Sihi)|5:40|22:02
+train|Maujpur - Babarpur|Pink|Jaffrabad|6:00|21:54
+train|Azadpur|Pink|Majlis Park|7:11|-
+train|Azadpur|Pink|Shalimar Bagh|6:05|-
+train|Shalimar Bagh|Pink|Netaji Subhash Place|6:07|-
+train|Netaji Subhash Place|Pink|Shalimar Bagh|7:04|-
+train|Netaji Subhash Place|Pink|Shakurpur|5:37|-
+train|Shakurpur|Pink|Netaji Subhash Place|7:01|-
+train|Punjabi Bagh West|Pink|Shakurpur|6:57|-
+train|Punjabi Bagh West|Pink|ESI - Basaidarapur|6:04|-
+train|ESI - Basaidarapur|Pink|Punjabi Bagh West|6:54|-
+train|ESI - Basaidarapur|Pink|Rajouri Garden|6:07|-
+train|Rajouri Garden|Pink|ESI - Basaidarapur|6:51|-
+train|Rajouri Garden|Pink|Mayapuri|5:08|-
+train|Mayapuri|Pink|Rajouri Garden|6:48|-
+train|Mayapuri|Pink|Naraina Vihar|6:48|-
+train|Naraina Vihar|Pink|Mayapuri|6:44|-
+train|Naraina Vihar|Pink|Delhi Cantonment|6:44|-
+train|Delhi Cantonment|Pink|Naraina Vihar|6:41|-
+train|Delhi Cantonment|Pink|Durgabai Deshmukh South Campus|6:41|-
+train|Durgabai Deshmukh South Campus|Pink|Delhi Cantonment|6:36|21:51
+train|Durgabai Deshmukh South Campus|Pink|Sir M. Vishweshwaraiah Moti Bagh|6:00|21:51
+train|Sir M. Vishweshwaraiah Moti Bagh|Pink|Durgabai Deshmukh South Campus|6:32|21:51
+train|Sir M. Vishweshwaraiah Moti Bagh|Pink|Bhikaji Cama Place|6:02|21:51
+train|Bhikaji Cama Place|Pink|Sir M. Vishweshwaraiah Moti Bagh|6:29|21:52
+train|Bhikaji Cama Place|Pink|Sarojini Nagar|6:05|21:52
+train|Sarojini Nagar|Pink|Bhikaji Cama Place|6:26|21:52
+train|Sarojini Nagar|Pink|Dilli Haat - INA|6:08|21:52
+train|Dilli Haat - INA|Pink|Sarojini Nagar|6:24|21:52
+train|Dilli Haat - INA|Pink|South Extension|5:19|21:52
+train|South Extension|Pink|Dilli Haat - INA|6:21|21:53
+train|South Extension|Pink|Lajpat Nagar|6:13|21:53
+train|Lajpat Nagar|Pink|South Extension|6:18|21:53
+train|Lajpat Nagar|Pink|Vinobapuri|5:24|23:14
+train|Vinobapuri|Pink|Lajpat Nagar|6:14|23:15
+train|Vinobapuri|Pink|Ashram|6:20|23:15
+train|Ashram|Pink|Vinobapuri|6:11|23:17
+train|Ashram|Pink|Sarai Kale Khan - Nizamuddin|6:24|23:17
+train|Sarai Kale Khan - Nizamuddin|Pink|Ashram|6:07|23:18
+train|Sarai Kale Khan - Nizamuddin|Pink|Mayur Vihar-I|6:15|23:18
+train|Mayur Vihar-I|Pink|Sarai Kale Khan - Nizamuddin|6:02|-
+train|Shree Ram Mandir Mayur Vihar|Pink|Mayur Vihar-I|6:00|-
+train|Shree Ram Mandir Mayur Vihar|Pink|Trilokpuri - Sanjay Lake|6:00|-
+train|Trilokpuri - Sanjay Lake|Pink|Shree Ram Mandir Mayur Vihar|6:15|-
+train|Trilokpuri - Sanjay Lake|Pink|East Vinod Nagar - Mayur Vihar-II|6:15|22:00
+train|East Vinod Nagar - Mayur Vihar-II|Pink|Trilokpuri - Sanjay Lake|6:17|21:59
+train|East Vinod Nagar - Mayur Vihar-II|Pink|Mandawali - West Vinod Nagar|6:17|21:59
+train|Mandawali - West Vinod Nagar|Pink|East Vinod Nagar - Mayur Vihar-II|6:20|21:59
+train|Mandawali - West Vinod Nagar|Pink|IP Extension|6:20|21:59
+train|IP Extension|Pink|Mandawali - West Vinod Nagar|6:00|21:59
+train|IP Extension|Pink|Anand Vihar|6:00|21:59
+train|Anand Vihar|Pink|IP Extension|6:04|21:58
+train|Anand Vihar|Pink|Karkarduma|6:05|23:10
+train|Karkarduma|Pink|Anand Vihar|5:58|23:28
+train|Karkarduma|Pink|Karkarduma Court|6:07|21:57
+train|Karkarduma Court|Pink|Karkarduma|6:10|22:10
+train|Karkarduma Court|Pink|Krishna Nagar|6:10|22:10
+train|Krishna Nagar|Pink|Karkarduma Court|6:12|21:57
+train|Krishna Nagar|Pink|East Azad Nagar|6:12|21:57
+train|East Azad Nagar|Pink|Krishna Nagar|6:15|21:57
+train|East Azad Nagar|Pink|Welcome|6:15|21:57
+train|Welcome|Pink|East Azad Nagar|6:23|21:54
+train|Welcome|Pink|Jaffrabad|6:18|21:54
+train|Jaffrabad|Pink|Welcome|6:03|21:54
+train|Jaffrabad|Pink|Maujpur - Babarpur|6:22|21:54
+train|Maujpur - Babarpur|Pink|Gokulpuri|6:00|21:54
+train|Gokulpuri|Pink|Maujpur - Babarpur|6:05|21:56
+train|Gokulpuri|Pink|Johri Enclave|6:02|21:56
+train|Johri Enclave|Pink|Gokulpuri|6:02|21:55
+train|Johri Enclave|Pink|Shiv Vihar|6:05|21:55
+train|Botanical Garden|Magenta|Okhla Bird Sanctuary|5:46|21:47
+train|Okhla Bird Sanctuary|Magenta|Botanical Garden|6:07|21:45
+train|Okhla Bird Sanctuary|Magenta|Kalindi Kunj|6:04|21:45
+train|Kalindi Kunj|Magenta|Okhla Bird Sanctuary|6:04|21:44
+train|Kalindi Kunj|Magenta|Jasola Vihar Shaheen Bagh|6:08|21:44
+train|Jasola Vihar Shaheen Bagh|Magenta|Kalindi Kunj|6:00|21:45
+train|Jasola Vihar Shaheen Bagh|Magenta|Okhla Vihar|5:40|21:45
+train|Okhla Vihar|Magenta|Jasola Vihar Shaheen Bagh|6:38|21:46
+train|Okhla Vihar|Magenta|Jamia Millia Islamia|5:43|21:46
+train|Jamia Millia Islamia|Magenta|Okhla Vihar|6:34|21:46
+train|Jamia Millia Islamia|Magenta|Sukhdev Vihar|5:45|21:46
+train|Sukhdev Vihar|Magenta|Jamia Millia Islamia|6:31|21:46
+train|Sukhdev Vihar|Magenta|Okhla NSIC|5:48|21:46
+train|Okhla NSIC|Magenta|Sukhdev Vihar|6:27|21:46
+train|Okhla NSIC|Magenta|Kalkaji Mandir|5:50|21:46
+train|Kalkaji Mandir|Magenta|Okhla NSIC|5:14|-
+train|Nehru Enclave|Magenta|Kalkaji Mandir|6:22|21:50
+train|Nehru Enclave|Magenta|Greater Kailash|5:54|21:50
+train|Greater Kailash|Magenta|Nehru Enclave|6:20|21:50
+train|Greater Kailash|Magenta|Chirag Delhi|5:56|21:50
+train|Chirag Delhi|Magenta|Greater Kailash|6:18|21:50
+train|Chirag Delhi|Magenta|Panchsheel Park|5:58|21:50
+train|Panchsheel Park|Magenta|Chirag Delhi|6:15|21:50
+train|Panchsheel Park|Magenta|Hauz Khas|6:00|21:50
+train|Hauz Khas|Magenta|Panchsheel Park|5:29|21:49
+train|Hauz Khas|Magenta|IIT|5:29|21:49
+train|IIT|Magenta|Hauz Khas|6:10|21:49
+train|IIT|Magenta|R. K. Puram|6:05|21:49
+train|R. K. Puram|Magenta|IIT|6:08|21:49
+train|R. K. Puram|Magenta|Munirka|6:07|21:49
+train|Munirka|Magenta|R. K. Puram|6:05|21:49
+train|Munirka|Magenta|Vasant Vihar|6:09|21:49
+train|Vasant Vihar|Magenta|Munirka|6:02|21:49
+train|Vasant Vihar|Magenta|Shankar Vihar|6:11|21:49
+train|Shankar Vihar|Magenta|Vasant Vihar|5:59|21:48
+train|Shankar Vihar|Magenta|Terminal 1-IGI Airport|6:14|21:48
+train|Terminal 1-IGI Airport|Magenta|Shankar Vihar|5:56|21:48
+train|Terminal 1-IGI Airport|Magenta|Sadar Bazar Cantonment|6:00|21:48
+train|Sadar Bazar Cantonment|Magenta|Terminal 1-IGI Airport|5:52|21:48
+train|Sadar Bazar Cantonment|Magenta|Palam|6:03|21:48
+train|Palam|Magenta|Sadar Bazar Cantonment|5:48|-
+train|Palam|Magenta|Dashrathpuri|6:07|-
+train|Dashrathpuri|Magenta|Palam|5:46|-
+train|Dashrathpuri|Magenta|Dabri Mor - Janakpuri South|6:10|-
+train|Dabri Mor - Janakpuri South|Magenta|Dashrathpuri|5:43|-
+train|Dabri Mor - Janakpuri South|Magenta|Janakpuri West|6:12|-
+train|Janakpuri West|Magenta|Dabri Mor - Janakpuri South|5:10|-
+train|Nangli|Grey|Dwarka|6:04|-
+train|Najafgarh|Grey|Nangli|6:00|-
+train|New Delhi|Airport Express|Shivaji Stadium|5:38|23:35
+train|Shivaji Stadium|Airport Express|New Delhi|5:14|23:57
+train|Indira Gandhi International Airport|Airport Express|Dwarka Sector 21|5:13|0:02
+train|Dwarka Sector 21|Airport Express|Indira Gandhi International Airport|6:00|23:30
+gate|Shaheed Sthal (New Bus Adda)|1|Deewan Nursing Home, Patel Nagar, Shani Temple, Chaudhary Chhabil Dass School, PWD Guest House, Hotel Pelican, Hapur Mor, Meerut Mor, Shaheed Park
+gate|Shaheed Sthal (New Bus Adda)|2|New Bus Adda, Red Mall, Mahamaya Stadium, Metro Parking, DRDO Complex, Islam Nagar
+gate|Hindon River|1|Raj Nagar Extension Societies, K D P Gol Chakkar, City Forest Park, Ghaziabad Nandgram, Haz House
+gate|Hindon River|2|Sai Upvan Temple, Hindon Ghat, Sai Upvan
+gate|Arthala|1|Parsavnath Exotica, Arthla Peer, Commercial Tax Office, City Forest Ghazibad, Mohan Mandir
+gate|Arthala|2|I.T.S College, Arthala Village
+gate|Mohan Nagar|1|Mohan Mandir, World Square Mal, Mita Pvt. Limited, Meerut Road, Mohan Nagar, Narendra Mohan Hospital
+gate|Mohan Nagar|2|Mohan Nagar Chowk, Vaishali Anand Vihar Road, Mohan Meakin Factory, Pollice Chowki Mohan Nagar, Mohan Nagar Bus Adda
+gate|Shyam Park|1|Police Station Sahaibabad, Shyam Park Extn., Ashok Vatika Apartment, Shani Chowk, Ram Lila Ground, Dr.B.R. Ambedkar Park, Lajpat Nagar, Ambay Hospital
+gate|Shyam Park|2|shyam Park, Lajpat Rai College, The Pentecostal Mission Church, Diwakra Model School
+gate|Major Mohit Sharma Rajendra Nagar|1|Rajendara Nagar Sector-2, 3, 5, Major Mohit Sharma Marg, Rajendara Nagar Police chowki, Miraz Cinema, Panchsheel Park
+gate|Major Mohit Sharma Rajendra Nagar|2|Satyam Enclave, Girdhar Enclave, Fire Station sahibabad, Durga Colony
+gate|Raj Bagh|1|Aradhana Cinema, Shalimar Garden, ESI Hospital, Dr. Ram Manohar Lohia Park, Vrindavan Garden
+gate|Raj Bagh|2|Institute of Managment Education (IME), Sahibabad Industrial Area, Indra Plaza
+gate|Shaheed Nagar|1|Pipe Market, Transport office, Nipun Saffron Valley, Aradhna Cinema, Bhadana Market, Apsara Border, ESI Hospital
+gate|Dilshad Garden|1|Vivek Vihar, Parking
+gate|Dilshad Garden|2|J & K Pocket Dilshad Garden
+gate|Jhilmil|1|Jhilmil
+gate|Jhilmil|2|DDA Flats
+gate|Mansarovar Park|1|Shahdara Industrial Area
+gate|Mansarovar Park|2|MCD Office
+gate|Shahdara|1|Shahdara Bus Terminal
+gate|Shahdara|2|Shahdara Indian Railway Station
+gate|Welcome|1|MCD Office
+gate|Welcome|2|Shaym Lal College, East MCD Office, Keshav Chowk, Chintamani Sharma Chowk
+gate|Seelampur|1|SDM Office
+gate|Shastri Park|1|DMRC Operational Control Centre Shastri Park, Delhi Metro Rail Police
+gate|Shastri Park|2|IT Park, Metro Vihar( DMRC Staff Quarters)
+gate|Kashmere Gate|1|MCD Park
+gate|Kashmere Gate|2|Maharaja Aggrasan Park
+gate|Kashmere Gate|3|Mori Gate Bus Stand
+gate|Kashmere Gate|4|Shamnath Marg
+gate|Kashmere Gate|5|Kudasiya Park
+gate|Kashmere Gate|6|ISBT Road
+gate|Kashmere Gate|7|ISBT
+gate|Kashmere Gate|8|ISBT
+gate|Tis Hazari|1|District Court Tis Hazari
+gate|Tis Hazari|2|St. Stephen Hospital
+gate|Tis Hazari|3|DMRC Parking
+gate|Pulbangash|1|Baraf Khana
+gate|Pulbangash|2|Parking
+gate|Pratap Nagar|1|Prathiba Vikas Vidyalaya Krishna Ganj, Krishna Ganj Railway Station.
+gate|Pratap Nagar|2|Sabzi mandi Railway Station
+gate|Shastri Nagar|1|Govt. Boys SR Sec School, Shastri Nagar, Sarai Rohilla Railway Station
+gate|Shastri Nagar|2|Shastri nagar
+gate|Inderlok|1|JJ Colony, Anand Nagar
+gate|Inderlok|2|M Block Shastri Nagar
+gate|Inderlok|3|Inderlok Line-5
+gate|Inderlok|4|Inderlok Cooler Market
+gate|Inderlok|5|Inderlok Masid
+gate|Kanhaiya Nagar|1|Tota Ram Bazar, Ganesg Pura
+gate|Kanhaiya Nagar|2|Maharishi Dayanand Park
+gate|Kanhaiya Nagar|3/4|JJ Colony, MCD Sports Complex
+gate|Keshav Puram|1|Lawerence Road
+gate|Keshav Puram|2|Nanak Kunj, Keshav Puram, DDA Shopping Complex.
+gate|Keshav Puram|3|Parking
+gate|Keshav Puram|4|Ashok Vihar
+gate|Netaji Subhash Place|1|Big Bazar, Ring Road
+gate|Netaji Subhash Place|2|Netaji Subhash Palace, District Centre
+gate|Netaji Subhash Place|3|Delhi Haat, Guru Govind Singh college, Tv Tower
+gate|Netaji Subhash Place|4|Wazir pur Depot
+gate|Netaji Subhash Place|5|Netaji subhash Centre
+gate|Kohat Enclave|1|Morya Enclave Police Station, Vishali Enclave, CD & KD Block, Pitampura
+gate|Kohat Enclave|2|Shakur Pur Basti
+gate|Kohat Enclave|3|Kapil Vihar Nishant Kunj
+gate|Madhuban Chowk|1|Mandakini Apartment, Rajasthali Apartment
+gate|Madhuban Chowk|2|Madhubun Chowk.
+gate|Madhuban Chowk|3|South Pitampura, Vishaka Enclave
+gate|Madhuban Chowk|4|Prashant Vihar, District Court Rohini
+gate|Rohini East|1/2|Om Sai Apartment, Rohini Sec-1, 2, 3, 6, 7 & 8
+gate|Rohini East|3|Metro Parking Rohini Sec 9, 10, 13 &14, Rajpur Village
+gate|Rohini West|1|Rohini Sec- 7, Lotus Apartment
+gate|Rohini West|2|Rajiv Gandhi Cancer Institute, Baba Saheb Ambedkar Hospital, Rohini Sec- 5
+gate|Rohini West|3|Swarn Jayanthi Park, Rohini Sec- 11, 16, 17, Metro Parking
+gate|Rithala|1|Jagan Institute of Management of Studies, Delhi Metro Rail Police Station Rithala
+gate|Rithala|2|Rohini Sec. 24
+gate|Rithala|3|Metro Walk, Rohini Sec.11 & 15
+gate|Samaypur Badli|2|Sanjay Gandhi Transport Nagar
+gate|Samaypur Badli|1|Badli Railway Staion
+gate|Rohini Sector 18, 19|2|Badli Village, Paradise apartment
+gate|Rohini Sector 18, 19|1|Divya jyoti apartment, Vardhman A.C. market
+gate|Haiderpur Badli Mor|3|Adarsh Nagar Railway Station, Max Hospital
+gate|Haiderpur Badli Mor|2|Adarsh Nagar Railway Station, Max Hospital
+gate|Haiderpur Badli Mor|1|Haiderpur, Badli Village
+gate|Jahangirpuri|1|Jahangir Puri Colony( J & K ) Block
+gate|Jahangirpuri|2|DDA Flat, Mahendra Park
+gate|Jahangirpuri|3|Fruit Mandi
+gate|Jahangirpuri|4|GTK Bus Depot
+gate|Adarsh Nagar|1|Moolchand Colony
+gate|Adarsh Nagar|2|Keval Park, Majlish Park
+gate|Adarsh Nagar|3|New Sabzi Mandi, Adarsh Nagar Indian Railway Station
+gate|Adarsh Nagar|4|Fruit Mandi, Sarai Pipal Thala
+gate|Azadpur|1|Mahendru Enclave, Model Town- III
+gate|Azadpur|2|Not Operational
+gate|Azadpur|3|Azadpur GT Road, Azadpur Railway Stn. Lal bagh
+gate|Azadpur|4|Municipal colony, Model town-3, Chatrasaal Stdm.
+gate|Model Town|1|Alpana Cinema, Model Town- II
+gate|Model Town|2|Tagor Park, Malikpur Village
+gate|Model Town|3|Kirpal Bagh, Ishwar Colony
+gate|Model Town|4|Gujrawalan town, Chhatrasal Stadium
+gate|Guru Tegh Bahadur Nagar|1|Rajan Babu TB Hospital
+gate|Guru Tegh Bahadur Nagar|2|Mukharji Nagar
+gate|Guru Tegh Bahadur Nagar|3|GTB Nagar
+gate|Guru Tegh Bahadur Nagar|4|King Sway Camp
+gate|Guru Tegh Bahadur Nagar|5|Nirankari Colony
+gate|Vishwavidyalaya|1|Reviera Apartment
+gate|Vishwavidyalaya|2|Mall Road
+gate|Vishwavidyalaya|3|Cavelary Lane
+gate|Vishwavidyalaya|4|University Campus Khalsa College
+gate|Vidhan Sabha|1|DMRC Officers Flats
+gate|Vidhan Sabha|2|Old Secretariat
+gate|Vidhan Sabha|3|Yellow Fever Inoculation Center MCD
+gate|Civil Lines|1|Sant parmanand Hospital
+gate|Civil Lines|2|IP college
+gate|Civil Lines|3|Oberoi Maidens Hotel
+gate|Chandni Chowk|1|Kucha Natwa, Hardyal Library
+gate|Chandni Chowk|2|Delhi Public Library
+gate|Chandni Chowk|3|Old Delhi Railway Station
+gate|Chandni Chowk|4|Closed
+gate|Chandni Chowk|5|Chandni Chawk Market, Shish Ganj Gurudwara, Red Fort
+gate|Chawri Bazar|1|Ajmeri Gate
+gate|Chawri Bazar|2|Hauz Qazi
+gate|Chawri Bazar|3|Nai Sadak
+gate|New Delhi|1|New Delhi Railway Station
+gate|New Delhi|3|Kamla Market
+gate|New Delhi|4|Rail Yatri Niwas
+gate|New Delhi|5|Airport Line
+gate|Rajiv Chowk|1|RK.Ashram
+gate|Rajiv Chowk|2|PVR Plaza, B & H Block
+gate|Rajiv Chowk|3|D & E Block
+gate|Rajiv Chowk|4|Odeon Cinema
+gate|Rajiv Chowk|5|N & F block
+gate|Rajiv Chowk|6|Palika Bazar
+gate|Rajiv Chowk|7|Regal Cinema
+gate|Rajiv Chowk|8|Oriental Bank
+gate|Patel Chowk|1/2|Rajiv Chowk
+gate|Patel Chowk|3|Sanchar Bhawan
+gate|Central Secretariat|1|Red Cross building
+gate|Central Secretariat|2|Krishi Bhawan
+gate|Central Secretariat|3|India Gate, Boat Club
+gate|Central Secretariat|4|Vijay Chowk
+gate|Central Secretariat|5|Rail Bhawan
+gate|Seva Teerth|1|Udyog Bhawan
+gate|Seva Teerth|2|Nirman Bhawan
+gate|Seva Teerth|3|Vayu Sena Bhawan
+gate|Seva Teerth|4|Sena Bhawan
+gate|Lok Kalyan Marg|1|Nagaland House
+gate|Lok Kalyan Marg|2|Race Course
+gate|Jor Bagh|1|Fire Station Safdarjung
+gate|Jor Bagh|2|Rajiv Gandhi Bhawan
+gate|Jor Bagh|3|Safdarjung Airport office complex
+gate|Dilli Haat - INA|1|Delhi Haat
+gate|Dilli Haat - INA|2|INA Market
+gate|Dilli Haat - INA|3|West Kidwai Nagar
+gate|Dilli Haat - INA|4|Laxmibai Nagar, Laxmibai Nagar Market, Sanjay Lake
+gate|Dilli Haat - INA|5|Delhi Haat
+gate|Dilli Haat - INA|6|INA Market
+gate|AIIMS|1|AIIMS Hospital
+gate|AIIMS|2|Ansari Nagar
+gate|AIIMS|3|Safdarjung Hospital
+gate|AIIMS|4|Vardhman Mahavir Medical College
+gate|Green Park|1|Yusuf Sarai Market
+gate|Green Park|2|Siri Fort auditorium
+gate|Green Park|3|Uphaar Cinema
+gate|Green Park|4|Gurudwara Sikh Sangat(Green Park)
+gate|Hauz Khas|1|Sarvpriya Vihar
+gate|Hauz Khas|2|Laxman Public School
+gate|Hauz Khas|3|RBI Colony
+gate|Hauz Khas|4|Kalu Sarai
+gate|Malviya Nagar|1|Geetanjali Enclave, Shivalik Enclave, Aurbindo College, Malviya Nagar Police Station
+gate|Malviya Nagar|2|Closed
+gate|Malviya Nagar|3|Metro Enclave, Saket Court, Max Hospital, DLF Mall
+gate|Malviya Nagar|4|PVR Saket, Press Enclave Road
+gate|Saket|1|Vidya Niketan School
+gate|Saket|2|SAI-UL-Azaib
+gate|Saket|3|CISF Northen Regional Headquarters
+gate|Qutab Minar|1/2|Anuvart Marg
+gate|Chhatarpur|1|Vasant Kunj Sector- D
+gate|Chhatarpur|2|Andheriya Mor
+gate|Sultanpur|1|Sultanpur Metro Depot
+gate|Sultanpur|2|Mehrauli Gurgaon Road
+gate|Ghitorni|1|Mehrauli Gurgaon Road
+gate|Ghitorni|2|Ghitorni Village
+gate|Arjan Garh|1|Aya Nagar
+gate|Arjan Garh|2|Air force Station Arjangarh
+gate|Guru Dronacharya|1|Global Business Park
+gate|Guru Dronacharya|2|Garden Estate Colony
+gate|Sikanderpur|1|DLF Phase II and III
+gate|Sikanderpur|2|Ambience Mall
+gate|MG Road|1|DT City Centre Mall
+gate|MG Road|2|MGF Metropolitan Mall
+gate|IFFCO Chowk|1|Umkal Hospital
+gate|IFFCO Chowk|2|IFFCO Tower
+gate|IFFCO Chowk|3|Sushantlok Phase- 1
+gate|Millennium City Centre Gurugram|1|Max Hospital Gurgaon
+gate|Millennium City Centre Gurugram|2|Gymkana Club Sector-29
+gate|Millennium City Centre Gurugram|3|Signature Tower
+gate|Dwarka Sector 21|1|Nh-8, BIJWASAN Village
+gate|Dwarka Sector 8|1|Spg Complex
+gate|Dwarka Sector 9|1|Pf Office
+gate|Dwarka Sector 9|2|Bharat Gas Godown
+gate|Dwarka Sector 10|1|Pinaclemall
+gate|Dwarka Sector 10|2|Dwaraka Dist Court
+gate|Dwarka Sector 11|1|Amrahi Village
+gate|Dwarka Sector 11|2|St.Gregorios School
+gate|Dwarka Sector 12|1|Sam International School
+gate|Dwarka Sector 12|2|Bansup Hospital
+gate|Dwarka Sector 13|2|Metro View Apartment
+gate|Dwarka Sector 14|1|Eros Etro Mall
+gate|Dwarka Sector 14|2|Nirmal Bharatiya Public School
+gate|Dwarka|1|CRPF Quarters
+gate|Dwarka|2|Kakrola Village
+gate|Dwarka|3|Nand Vihar, Hari Vihar, Shyam Vihar, Kakrola Village, Shivani Enclave, CRPF Quarters, Vipin Garden
+gate|Dwarka|4|Nand Vihar, Hari Vihar, Shyam Vihar, Kakrola Village, Shivani Enclave, CRPF Quarters, Vipin Garden
+gate|Dwarka Mor|1|Vipin Garden
+gate|Dwarka Mor|2|Rama Park
+gate|Nawada|1|Rnayar Hospital
+gate|Nawada|3|Dwaraka Mor
+gate|Nawada|4/5|Mahendru Hospital
+gate|Uttam Nagar West|1|Om Vihar
+gate|Uttam Nagar West|2|Dal Mill Road
+gate|Uttam Nagar West|3|Prem Nagar
+gate|Uttam Nagar West|4|Arya Samaj Road
+gate|Uttam Nagar East|1|Pankha Road
+gate|Uttam Nagar East|2|Dtc Bus Terminal
+gate|Janakpuri West|1|Vikas Puri
+gate|Janakpuri West|2|District Centre, DMRC Parking
+gate|Janakpuri West|3|Sub Registrar Office, Janakpuri Police Station
+gate|Janakpuri East|1|Mahavir Nagar
+gate|Janakpuri East|2|Kanjawal Nagar
+gate|Janakpuri East|3|Jankpuri B1, B2
+gate|Tilak Nagar|1|Central Market Tilak Nagar
+gate|Tilak Nagar|2|7th Floor Temple
+gate|Tilak Nagar|3|Jail Road Gurudwara
+gate|Tilak Nagar|4|Prem Nagar
+gate|Subhash Nagar|1|State Bank Of India Tilak Nagar
+gate|Subhash Nagar|2|Pacific Mall
+gate|Subhash Nagar|3|Tilak Nagar Police Station
+gate|Subhash Nagar|4|Minakshi Garden
+gate|Tagore Garden|1|Khyala Kendriya Vidyalaya
+gate|Tagore Garden|2|Kukreja Hospital
+gate|Tagore Garden|3|Cambridge School
+gate|Tagore Garden|4|Rajouri Garden J Block
+gate|Rajouri Garden|1|Mtnl Office
+gate|Rajouri Garden|2|Rajouri Garden Metro Thana
+gate|Rajouri Garden|3|Vishal Cinema
+gate|Rajouri Garden|4|City Square Mall
+gate|Rajouri Garden|5|Ilhabad Bank
+gate|Rajouri Garden|7|Bikenerwala
+gate|Ramesh Nagar|1|Metro Parking
+gate|Ramesh Nagar|2|Ramesh Nagar
+gate|Ramesh Nagar|3|Sun Temple
+gate|Ramesh Nagar|4|Main Najafgarh Road
+gate|Ramesh Nagar|5|Namdhari Colony
+gate|Moti Nagar|1|Mn Fire Station
+gate|Moti Nagar|2|Main Moti Nagar Market
+gate|Moti Nagar|3|Kirti Nagar
+gate|Moti Nagar|4|Dmrc Parking
+gate|Kirti Nagar|1|Furniture Market Moments Mall
+gate|Kirti Nagar|2|Not Operational
+gate|Kirti Nagar|3|Kirti Nagar Railway Station Parking
+gate|Kirti Nagar|4|Not Operational
+gate|Kirti Nagar|5|Parking
+gate|Shadipur|1|Dtc Bus Depot
+gate|Shadipur|4|Shanti Place Hotel
+gate|Shadipur|6|DTC Volony
+gate|Shadipur|7|Satyam Cinema
+gate|Patel Nagar|1|Ayur House
+gate|Patel Nagar|2|BB Patel Nagar Hospital
+gate|Patel Nagar|3|Hotel Bricks
+gate|Patel Nagar|4|Pusa Institute
+gate|Patel Nagar|5|Dmrc Parking Area
+gate|Patel Nagar|6|Ranjeet Nagar
+gate|Rajendra Place|1|Hotel Sidartha
+gate|Rajendra Place|2|Blk Hospital
+gate|Rajendra Place|3|Fire Station
+gate|Rajendra Place|4|Pusa Institute
+gate|Karol Bagh|1|Karolbagh Markrt
+gate|Karol Bagh|2|Pusa Road
+gate|Karol Bagh|4|Faishan Big Bazar
+gate|Karol Bagh|5|City Hospital
+gate|Karol Bagh|6|Apsara Arcade
+gate|Karol Bagh|7|Ganga Ram Hospital
+gate|Karol Bagh|8|Jeevan Nursing Home
+gate|Jhandewalan|1|Jhulelal Mandir
+gate|Jhandewalan|2|Vediocon Tower
+gate|Jhandewalan|3|Hanuman Mandir
+gate|Jhandewalan|4|Baba Lalji Mandir
+gate|Ramakrishna Ashram Marg|1|Heart And Lung Hospital
+gate|Ramakrishna Ashram Marg|2|R K Ashram
+gate|Ramakrishna Ashram Marg|3|Gol Market
+gate|Ramakrishna Ashram Marg|4|Lady Harding Hospital
+gate|Ramakrishna Ashram Marg|5|Dmrc Metro Parking
+gate|Barakhamba Road|1|Metro Bhavan
+gate|Barakhamba Road|2|Kanchanjunga Building
+gate|Barakhamba Road|3|Dcm Building
+gate|Barakhamba Road|4|Inderprakash And Vijay Building
+gate|Barakhamba Road|5|Narayan Manjil
+gate|Barakhamba Road|6|New Delhi House
+gate|Mandi House|2|sikandara Road
+gate|Mandi House|1|Himanchal Bhawan
+gate|Mandi House|3|National School of Drama
+gate|Supreme Court|1|Supreme Court
+gate|Supreme Court|2|ITO
+gate|Supreme Court|3|Way To IITF Gate No.10
+gate|Indraprastha|1|DTC Head Quarters
+gate|Indraprastha|2|Parking
+gate|Yamuna Bank|1|Yamuna Bank Staff Quarters
+gate|Akshardham|1|Swami Narayana Akshardham Mandir
+gate|Akshardham|2|Parking
+gate|Mayur Vihar-I|1|Hindustan Apartment, Ips Apartment
+gate|Mayur Vihar-I|2|Jeevan Anmol Hospital, Transport Authority
+gate|Mayur Vihar-I|3|Mayur Vihar Pocket-1
+gate|Mayur Vihar-I|4|Arya Samaj Mandir
+gate|Mayur Vihar Extension|1|Samachar Apartment
+gate|Mayur Vihar Extension|2|Glaxo Apartmemt
+gate|New Ashok Nagar|1|Dharmshila Cancer Hospital
+gate|Noida Sector 15|1|Noida Sec 1, 2, 3&4 Hhec Building, Naruja Hotel, Indian Oil Building
+gate|Noida Sector 15|2|Golchakkar
+gate|Noida Sector 16|1|Rajnigandha Chowk
+gate|Noida Sector 16|2|Naya Bansh Film City
+gate|Noida Sector 18|1|Atta Market
+gate|Botanical Garden|1|Chhalera village, Amity University, Salapur Village, Bus Terminal Sec. 37
+gate|Botanical Garden|2|Amar Shaheed Vijayant Enclave Sector 29, N.M.C. Hospital, Arun Vihar Sec. 37, Bus Terminal Sec. 37, Authority Parking, Metro Parking
+gate|Botanical Garden|3|Authority Parking, Metro Parking
+gate|Botanical Garden|4|Amar Shaheed Vijayant Enclave Sector 29, Chhalera village, Amity University, Salapur Village, Bus Terminal Sec. 37, Metro Parking, N.M.C. Hospital, Arun Vihar Sec. 37
+gate|Golf Course|2|Golf Course Ground Noida
+gate|Noida City Centre|1|Roadways Bus Stand
+gate|Noida City Centre|2|Rajkiya Degree College Noida
+gate|Noida City Centre|3|Sector 32 & 34, Sector 60 & 62, Rodways Bus stand
+gate|Noida City Centre|4|I.C.P.O, Government Post Graduate College, Sector 39, 41, 50 & 51
+gate|Noida Sector 34|1|North towards Billbong High School
+gate|Noida Sector 34|2|South towards ALOK VIHAR 1
+gate|Noida Sector 52|1|North towards Noida Sec-52, 53, 61
+gate|Noida Sector 52|2|North Towards Noida Sec-72, 73, 74, 75, 76, 77
+gate|Noida Sector 52|3|South Noida Sector-51, Hoshiyarpur Village
+gate|Noida Sector 61|1|West towards Sai Karuna Dham Temple
+gate|Noida Sector 61|2|East towards Noida Sector-70, 71 Police Station Sec.-71
+gate|Noida Sector 59|1|West towards UFLEX Limited, Bishan Pura Village
+gate|Noida Sector 59|2|East towards Mamura Village
+gate|Noida Sector 62|1|West towards Fortis Hospital
+gate|Noida Sector 62|2|East towards Noida Sector- 63, 64, 65
+gate|Noida Electronic City|1|South towards Towards Sector- 62, 63
+gate|Noida Electronic City|2|North towards Towards Sector- 63
+gate|Noida Electronic City|3|towards Jay Pee Institute of Information Technology
+gate|Laxmi Nagar|1|D Block Laxmi Nagar
+gate|Laxmi Nagar|2|Shakarpur
+gate|Laxmi Nagar|3|Patel Hospital
+gate|Nirman Vihar|1|V3S Mall, Bharat Public School
+gate|Nirman Vihar|2|Bharat Colony
+gate|Nirman Vihar|3|Nirman Vihar Area
+gate|Preet Vihar|1|Soffpro Institute
+gate|Preet Vihar|2|Taneja Hospital
+gate|Preet Vihar|3|State Bank of India
+gate|Preet Vihar|4|Punjab National Bank
+gate|Karkarduma|1|Karkardooma Court
+gate|Karkarduma|2|Metro Parking
+gate|Anand Vihar|1|Urban Institute Of Management
+gate|Anand Vihar|2|ISBT Anand Vihar
+gate|Anand Vihar|3|Anand Vihar I.S.B.T
+gate|Anand Vihar|4|Anand Vihar Railway Station
+gate|Kaushambi|1|Kaushambi
+gate|Kaushambi|2|Wave Cinema
+gate|Vaishali|1|Vaishali
+gate|Vaishali|2|Shri Krishanvatika Vaishali Sec- 4
+gate|Ashok Park Main|1|Madan Park, Ashok Park Extn.
+gate|Ashok Park Main|2|Ashok Park Colony, Rampura
+gate|Punjabi Bagh East|1|Punjabi Bagh, Railway Colony
+gate|Punjabi Bagh East|2|Transport Centre
+gate|Shivaji Park|1|Shivaji Park Colony, DCP Office(D.P)
+gate|Shivaji Park|2|Indian Oil Depot
+gate|Madipur|1|Madipur JJ Colony
+gate|Madipur|2|Railway Reservation Centre
+gate|Paschim Vihar East|1|Bharati Vidyapeeth University, Balajee Action Hospital
+gate|Paschim Vihar East|2|Ordance Depot, Multan Nagar
+gate|Paschim Vihar West|1|Jwalaheri Market, Vishal Bharti Public School
+gate|Paschim Vihar West|2|Sahdev Park, Multan Nagar
+gate|Peeragarhi|1|Ekta Enclave, Redison Blue, DTC Busdepot Peeragarhi
+gate|Peeragarhi|2|Mangol Puri Industrial Area, Safal Fruit &Vegitable
+gate|Udyog Nagar|1|JJ Colony, Mianwali police station, wali nagar, Shiv vihar
+gate|Udyog Nagar|2|DTC BusDepot, Udyog Nagar Industrial Area
+gate|Maharaja Surajmal Stadium|1|Rail Neer Water Plant, Nihal Vihar
+gate|Maharaja Surajmal Stadium|2|Surajmal Stadium, MCD Community Center
+gate|Nangloi|1|Kirari More, Delhi Police Staff quarters
+gate|Nangloi|2|Govt.Sarvodaya Bal, Kanya Vidhalaya Nangloi, Govt Girls Sr, Sec School Nangloi
+gate|Nangloi Railway Station|1|Booming Dales Public School
+gate|Nangloi Railway Station|2|Govt Girls Sr. Sec. School School JJ Colony, Kamp No.2, Nangloi
+gate|Rajdhani Park|1|Timber Market
+gate|Rajdhani Park|2|Union Bank of India, Sai Vatika
+gate|Mundka|1|Bahadurgarh Rohthak Road
+gate|Mundka|2|Janardan Rai Nagar Institutie of Aviation Technology, Rajender Lakra Model School
+gate|Mundka Industrial Area|1|DDA Flats Bakkarwala, Mundka Industrial Area, LoknayakPuram
+gate|Ghevra|1|Shri Vaishno Mata Mandir, Late Sahib Singh Verma Swabhimam Sthal, Neelwaal Gaon, Hiran Kudna Mor
+gate|Ghevra|2|Ghevra Railway Station, Ghevra Village, Sawda Colony
+gate|Tikri Kalan|1|Shirdi Sai Temple, Tikri Kalan Village, Prince Public School
+gate|Tikri Kalan|2|HP Delhi Terminal and Receiving Station, Azad Hind Gram
+gate|Tikri Border|1|Lekhram Colony, Tikri Market, Govt. Sarvodaya Kanya Vidyalaya, Geetanjali Colony, PVC Road/Market, Shri Ram Global School, Govt. Boys Senior Secondary School
+gate|Tikri Border|2|Tikri Border Toll Tax, Hira Market, Haridas Colony, Kodiya Colony
+gate|Pandit Shree Ram Sharma|1|MIE Part-B, Jeevan Jyoti Colony, Jeevan Jyoti Hospital, Delhi Metro Staff Quarter, Sector 9 & 9A
+gate|Pandit Shree Ram Sharma|2|MIE Part-A, Relaxo Footwear Industry, Chotu Ram Nagar
+gate|Bahadurgarh City|1|Bus Stand Bahadur Garh, New Sabji Mandi, Dalbir Nagar, Basant Vihar, Astha Hospital
+gate|Bahadurgarh City|2|Shaheed Brigadier Hoshiyar Singh Stadium, Sadar Thana Brahma Shakti Sanjivni Hospital
+gate|Brigadier Hoshiyar Singh|1|Tau Devilal Park, Sector-6, Sector-7, Housing Board Colony
+gate|Brigadier Hoshiyar Singh|2|Old Industrial Area, Civil Hospital, New Basti, Nehru Park
+gate|Satguru Ram Singh Marg|1|Patel Nagar Railway Station
+gate|Lal Qila|1|Red Fort, Indian War Museum, Lahori Gate, Ballimaran, Digambar Jain Lal Mandir, Chandani Chawk Road, Central Baptist Church, Gurudwara Sisganj Sahib, Town Hall, Nai Sarak, � Shahi Masjid Fatehpuri, Lajpat Rai Market. �
+gate|Lal Qila|2|Old Delhi Railway station, St. Mary's Catholic/Presentation Convent Sr. Sec School, G.P.O., Ring Road, Anguri Bag, S.P. Mukherjee Marg, Yamuna Bazar �
+gate|Lal Qila|3|Old Delhi Railway station, St. Mary's Catholic/Presentation Convent Sr. Sec School, G.P.O., Ring Road, Anguri Bag, S.P. Mukherjee Marg, Yamuna Bazar
+gate|Lal Qila|4|Red Fort, Indian War Museum, Lahori Gate, Ballimaran, Digambar Jain Lal Mandir, Chandani Chawk Road, Central Baptist Church, Gurudwara Sisganj Sahib, Town Hall, Nai Sarak, � Shahi Masjid Fatehpuri, Lajpat Rai Market.
+gate|Jama Masjid|1|Darya Ganj, Kasturba Road, Kasturba Hospital, Jagat Cinema, Urdu Bazar Road, Delhi Public Library, Ketan Mehal
+gate|Jama Masjid|2|Meena Bajaar, Jama Masjid
+gate|Jama Masjid|3|Red Fort, Shantivan, Shakti Sthal, Sunehri Masjid
+gate|Jama Masjid|4|Parade Groud Parking, Subhash Marg
+gate|Jama Masjid|5|Firozshah Kotla Stadium
+gate|Delhi Gate|1|Maulana Azad Medical College, Bahadurshah Jafar Marg, Delhi parsi Anjuman Guest House
+gate|Delhi Gate|2|New Delhi Tuberculosis Centre, Lok Nayak Jai Prakash Hospital, G.B Pant Hospital, Ram Leela Maidan
+gate|Delhi Gate|3|MTNL Building/Telephone Exchange, Oriental House, Asaf Ali Road, Delite Cinema, Prabhat Publication, Netaji Subhash Marg, Daryaganj
+gate|Delhi Gate|4|Ambedkar Stadium, National Gandhi Museum & Library, Jawaharlal Nehru Marg, Raj Ghat, Prakash Chand Jain Marg
+gate|ITO|1|Andhra education society, Gandhi peace foundation
+gate|ITO|2|Ramcharan agarwal chowk, Dayal singh library
+gate|ITO|3|Indian national science academy, University grants commission
+gate|ITO|4|Dolls museum, Herald house, Pearey lal bhawan
+gate|ITO|5|Delhi police head quarter, PWD head quarter
+gate|ITO|6|Income tax office, Vikas minar
+gate|Janpath|1|Western Court
+gate|Janpath|2|Janpth Market, General Williams Masonic poly clinic, Jantar Mantar
+gate|Janpath|3|Jawahar Vyapar Kendra, Cottage Emporium
+gate|Janpath|4|East Court
+gate|Khan Market|1|UPSC Bhawan, Dholpur House, Delhi High Court
+gate|Khan Market|2|Pandara Road, Golf Link
+gate|Khan Market|3|Lodhi Road, Amibassador Hotel
+gate|Khan Market|4|Khan Market, Lok Nayak Bhawan
+gate|Jawaharlal Nehru Stadium|1|Delhi Transco Ltd.
+gate|Jawaharlal Nehru Stadium|2/3|CGO Complex
+gate|Jawaharlal Nehru Stadium|4|CRPF Ground
+gate|Jawaharlal Nehru Stadium|5|Dayal Singh College
+gate|Jangpura|1|Soochna Bhawan, Electronic Niketan
+gate|Jangpura|2|EROS Cinema Jangpura Extn., Nizamuddin Railway Station
+gate|Jangpura|3|MTNL Building, JLN Stadium, Scope Complex
+gate|Lajpat Nagar|1|Metro Parking
+gate|Lajpat Nagar|2|3Cs Cinema
+gate|Lajpat Nagar|3|Defence Colony
+gate|Lajpat Nagar|4|Moolchand Hospital, Lajpat Nagar Block A, B, C.
+gate|Lajpat Nagar|5|Central Market, Lajpat Nagar Block D, I, J, K, L
+gate|Moolchand|1|Rajkumari Amrit Kaur Nursung, Kendhriya vidyalaya Andrews Ganj, Vijram Hotel
+gate|Kailash Colony|1|SantNagar, RG Stone Hospital, Kailash Colony
+gate|Kailash Colony|2|Greater Kailsh-1, Zamrudpur Village
+gate|Nehru Place|1|ISKON Temple
+gate|Nehru Place|2|EROS Corporate, Satyam Cinema
+gate|Kalkaji Mandir|1|Kalkaji Mandir, Nehru Place Terminal, Lotus Temple
+gate|Kalkaji Mandir|2|Lotus Temple, Kalkaji Mandir, Astha Kunj Park
+gate|Kalkaji Mandir|3|Nehru Place DTC Bus Terminal, Fire Brigade Office, Baba Bhaironath Mandir
+gate|Kalkaji Mandir|4|MTNL Office, BSES Corporate Office
+gate|Govindpuri|1|Banarasi Das Chandiwala Hospital& Educational Institue NSIC Ground
+gate|Govindpuri|2|C.R Park, Jamia Millia, Islamia University, DeshBhandu College
+gate|Harkesh Nagar Okhla|2|Harkesh Nagar, Okhla Phase-1, 2&3, Sanjay Colony, Govt Boys/Girls Sr Sec. School, Harkesh Nagar, New Delhi-110020
+gate|Harkesh Nagar Okhla|3|Jasola
+gate|Harkesh Nagar Okhla|4|Govind Puri
+gate|Jasola Apollo|1|Jasola Distric Park, Living Style Mail, Kalindi Park
+gate|Jasola Apollo|2|Container Corporation of India Limited
+gate|Sarita Vihar|1|Sarita Vihar
+gate|Sarita Vihar|2|Madan Pur Kadar
+gate|Mohan Estate|1|Sarita Vihar Depot, AALI GAON, NIIT Technologies
+gate|Tughlakabad Station|1|Tughlakabad Railway Station, NTPC Badarpur Plant
+gate|Badarpur Border|1|Passengers Underpass, near Faridabad Toll Plaza
+gate|Badarpur Border|2|Institue of Hotel Management
+gate|Sarai|1|north-Vatika tower
+gate|Sarai|2|south-L&T building
+gate|Sarai|3|east-Crown Park
+gate|NHPC Chowk|1|north-Rajiv Chowk, Santosh Nagar, NHPC
+gate|NHPC Chowk|2|south-SSR, DLF INDUSTRIAL AREA, Spring Field, Jiva Ayurvedic
+gate|NHPC Chowk|3|west-SSR corporate park, Lakkadpur
+gate|Mewla Maharajpur|1|north-HAVELS, Sec-30, 31, Spring Field Colony, Indraprasth Colony.
+gate|Mewla Maharajpur|2|south-SRS, Mewala Maharajpur Chowk, sec-28
+gate|Mewla Maharajpur|3|west-Sec-46, 47, 48
+gate|Sector 28|1|north-SRS MALL, SEC-28, SEC-30 POLICE LINE, Bhavishya Nidhi Enclave, Sec-31 Market, SRS Cinema
+gate|Sector 28|2|south-Tarang Archid Apartments, Sunshine Apartment, Asian Hospital, Escort Hospital, Dynesty International School.
+gate|Sector 28|3|west-Beebay Play School, Escort Corporate Center, Perfect Vision Hospital, Kartik Vihar, Sec-27.
+gate|Badkhal Mor|1|north-Verddhman Multiplex Mall
+gate|Badkhal Mor|2|south-Chlrif Apartment, Delhi Public School.
+gate|Badkhal Mor|3|west-Karkhana Bagh Indistrial area
+gate|Old Faridabad|1|north-Sec-16
+gate|Old Faridabad|2|south-Sec-15, Magpia Holiday Resort, Park Hospital
+gate|Old Faridabad|3|west-Faridabad Railway Station, EF 3 Mall, Sant Nagar, Parshnath Mall
+gate|Neelam Chowk Ajronda|1|north-Megpai
+gate|Neelam Chowk Ajronda|2|south-Crown Plaza
+gate|Neelam Chowk Ajronda|3|west-Neelam Chowk
+gate|Bata Chowk|1|north-IMT Faridabad
+gate|Bata Chowk|2|south-SRS Multiplex, Sec-12, Parshnath City Mall
+gate|Bata Chowk|3|west-Airforce Station, Radisson Hotel, Sec-20
+gate|Escorts Mujesar|1|north-SEC-7, SEC-11, YMCA Chowk, Park Hospital
+gate|Escorts Mujesar|2|south-Sec-07, YMCA University
+gate|Escorts Mujesar|3|west-Piyush Goyal, Mujesar Village
+gate|Sant Surdas (Sihi)|1|State Bank of india, YMCA University, DHBVN XEN Office, PASCO TATA Motors
+gate|Sant Surdas (Sihi)|2|NTPC Faridabad, Sarvodaya Hospital, Sihi Village, NCB Colony, HSEB Colony
+gate|Sant Surdas (Sihi)|3|SAIL, Good Year Company, Mujesar Village
+gate|Raja Nahar Singh (Ballabhgarh)|1|Sohna Road, District Jail, Chawla Colony, Bus Stand Balllabhgarh, Nahar Singh Park and Place, Aggarwal High School and College
+gate|Raja Nahar Singh (Ballabhgarh)|2|City Park, Palwal, CRHSP AIIMS Ballabhgarh, Anaj and Fruit Mandi
+gate|Raja Nahar Singh (Ballabhgarh)|3|Ballabgarh Railway station
+gate|Maujpur - Babarpur|1|Maujpur - Babarpur
+gate|Jaffrabad|1|Zeenat Mahal School, Main Jafrabad
+gate|Jaffrabad|2|Loni Bus Depot, Gulab Vatika
+gate|Majlis Park|1|Mukundpur Staff Qtrs.
+gate|Majlis Park|2|Jahangir puri fire Stn. & Adarsh Ngr. Police Stn.
+gate|Shalimar Bagh|1|Kendriya Vidyalaya.
+gate|Shalimar Bagh|2|Fortis Hospital
+gate|Shalimar Bagh|3|Wazirpur fire Stn.
+gate|Shalimar Bagh|4|Computer Market
+gate|Shalimar Bagh|5|EPF Office, KC Goyal Marg.
+gate|Shakurpur|1|Shakurpur colony, MCD Ployclinic.
+gate|Shakurpur|2|Anandwas shakurpur, Shakurpur Railway Stn.
+gate|Punjabi Bagh West|1|Traffic training park, punjabi bagh paschim colony, Maharaja Aggarsain Hospital.
+gate|ESI - Basaidarapur|1|Rajhdhani college, Training Park
+gate|ESI - Basaidarapur|2|Club road, ESI hospital
+gate|Mayapuri|1|Braham kumari ashram, Priyadrahsni Park
+gate|Mayapuri|2|Government Of India Press, Mayapuri Depot(DTC)
+gate|Naraina Vihar|1|BEHL Hospital, Block B-central Park, Naraina vihar ring road
+gate|Naraina Vihar|2|Post office, Naraina Vihar Village, Village Park
+gate|Delhi Cantonment|1|R&R Hospital
+gate|Delhi Cantonment|2|Brar Squire Railway Stn.
+gate|Durgabai Deshmukh South Campus|1|Sh Venkateswar College, Satya Niketan
+gate|Durgabai Deshmukh South Campus|2|Northen Railway ECO park, Smriti Vatika, San Martin Park
+gate|Sir M. Vishweshwaraiah Moti Bagh|1|Sector-12 R. K. Puram, Sector-9 R. K. Puram, K. D. Colony, North Moti Bagh, Aradhna Enclave
+gate|Sir M. Vishweshwaraiah Moti Bagh|2|Block A Moti Bagh, Block B Moti Bagh, Sector-3 Shanti Niketan, South Moti Bagh, Shanti Niketan, Sadhu Vaswani Mission Medical Centre
+gate|Sir M. Vishweshwaraiah Moti Bagh|3|Sector-12 R. K. Puram, Sector-9 R. K. Puram, K. D. Colony, North Moti Bagh, Aradhna Enclave
+gate|Bhikaji Cama Place|1|Netaji Nagar (Block A, B, C, G), Palika Bhawan, RK Puram Sector-13
+gate|Bhikaji Cama Place|2|Sector-55, Sulekha Vihar (Across), DTC Sarojini Nagar Depot
+gate|Bhikaji Cama Place|3|EIL, Hyatt Regency, Gail India Ltd
+gate|Sarojini Nagar|1|Sarojini Nagar Market, Delhi Public Library, Sarojini Nagar (Block C, D)
+gate|Sarojini Nagar|2|Pilanji Gaon, Sarojini Nagar (Block- A, B, X, Y, AB, AG)
+gate|South Extension|1|East Kidwai Nagar, NBCC Flats, Kale Khan Ka Makbara
+gate|South Extension|2|South Extension Part-1 Market, South Extension Part-1 (Block C, D, E, G, H, N)
+gate|South Extension|3|South Extension Part-2 Market, South Extension Part-2 (Block E, D, L, M)
+gate|South Extension|4|South Extension Part-2 Market, AIIMS Campus, National Medical Library
+gate|Vinobapuri|1|Delhi Public Library
+gate|Vinobapuri|2|Nehru Nagar
+gate|Ashram|1|Delhi Fire Service Station
+gate|Ashram|2|Siddharth Enclave
+gate|Ashram|3|Kilokari Market
+gate|Sarai Kale Khan - Nizamuddin|1|Sarai Kale Khan Bus Stand
+gate|Sarai Kale Khan - Nizamuddin|2|Hazarat Nizzamuddin Railway Station
+gate|Shree Ram Mandir Mayur Vihar|1|Pratap Nagar
+gate|Shree Ram Mandir Mayur Vihar|2|Chilla Village
+gate|Trilokpuri - Sanjay Lake|1|Sanjay Lake, Chand Cinema, Lal Bahadur Shastri Hospital, Dharamshila Cancer Hospital.
+gate|East Vinod Nagar - Mayur Vihar-II|1|Sarvodaya Govt. School, Mayur Vihar Pocket C, Radha Soami Satsang Beas, Super Shine Chowk
+gate|East Vinod Nagar - Mayur Vihar-II|2|Sport Camplex, Phase-ii Gurudwara, Bimla Devi Hospital, DTC Depot
+gate|Mandawali - West Vinod Nagar|1|Ras Vihar Appartment, Engineers State Appartment, Fire Station, Mandawali, Madhu Vihar/Mandawali Police Station.
+gate|IP Extension|1|DDA Park, Max Hospital
+gate|Karkarduma Court|1|Rishabh Vihar, Priya Enclave, Garg Hospital, Kendriya Vidyalaya, AGCR Enclave, Modren Public School, Kottakkal Ayurvedic Hospital, MTNL Office
+gate|Karkarduma Court|2|Karkarduma Court, Dr. Hedgewar Hospital, Govt. Of Delhi District Employment Exchange, LIC Apartment, Chitrkut Apartment, Anand Vihar Police Station, Regional Council of ICAI( Northen India)
+gate|Karkarduma Court|3|Karkarduma Village, Saini Enclave, Sharad Vihar, Shanti Mukunda Hospital
+gate|Krishna Nagar|1|Sri Ram Vihar, Lal Quarter Market, Radhe Puri, Shri Ram Singh Hospital And Health Institute, Krishan Nagar Market, Anandpur Sahib Charitable Turst, Holy Child Hospital.
+gate|Krishna Nagar|2|Vishwas Nagar, Hans Apartment, DCP Office, Farsh Bazar, Dr. Hedgewar Arogya Sansthan
+gate|East Azad Nagar|1|Brijraj Sweets, Allahbad Bank, Azad Nagar.
+gate|East Azad Nagar|2|Bhola Nath Nagar, Shalimar Park, Police Station.
+gate|Gokulpuri|1|Gokulpuri, Ganga Vihar, Sarvodaya Kanya Vidyalaya, Govt. Boys Sr. Secondary School.
+gate|Gokulpuri|2|Police Station Gokalpuri, Sarvodaya Kanya Vidyalaya, Govt. Boys Sr. Secondary School, Dr. Bhim Rao Ambedkar College, Yamuna Vihar.
+gate|Johri Enclave|1|Johripur, Indra Enclave, Ganga Enclave
+gate|Johri Enclave|2|Loni Bus Depot, Gulab Vatika
+gate|Shiv Vihar|1|Inderpuri Colony, Ambedkar Nagar
+gate|Shiv Vihar|2|Jawahar Nagar, Balraj Nagar
+gate|Okhla Bird Sanctuary|1|Okhla Bird Sanctuary Gate No.-1, Amrapali Marg, Raipur Khadar, Noida Sec-94, Rotary Noida Blood Bank, Bakhtawar pur
+gate|Okhla Bird Sanctuary|2|Okhla Bird Sanctuary Gate No.-1, Amrapali Marg, Raipur Khadar, Noida Sec-94, Rotary Noida Blood Bank, Bakhtawar pur
+gate|Okhla Bird Sanctuary|3|Amity University, Mahamaya Flyover, Naida Sec.-37 Bus Station, Worlds Of Wonder Park, Salapur Colony, Mahamaya Balika Inter College, HCL Sec.-125
+gate|Okhla Bird Sanctuary|4|Supernova Apartment
+gate|Kalindi Kunj|1|Jaitpur, Mithapur, Madanpur Khadar, Kalindi kunj Park, Abul Fazal Enclave, Shaheen bagh
+gate|Jasola Vihar Shaheen Bagh|1|Working Women's Hostel(YWCA), Good Samaritan School, HIG Flats, Sec.-9A, Jasola Vihar (DDA), DDA Marriage Hall, Govt. Boys/Girls Senior Secondary School(Shaheen Bagh/Jasola), Sanjeevni Hospital, Jasola Village, Shaheen Bagh Police Station, Abdul Fazal Enclave Part-I & Part-II, Grave Yard, Okhla Vihar
+gate|Jasola Vihar Shaheen Bagh|3|Shaheen Bagh, Choudhary Charan Singh Udyan, Delhi Rides, Sarita Vihar, Madanpur Khadar
+gate|Jasola Vihar Shaheen Bagh|4|DAV School, Living Style Mall, SFS Flats, Sec 7&8, Jasola Vihar (DDA), Jasola Pocket 1&2
+gate|Okhla Vihar|1|Okhla Head, Canal Colony, Okhla Village, Okhla Bus Terminal, Jamia Nagar Police Station, Delhi electrol Office
+gate|Okhla Vihar|2|Okhla Head, Canal Colony, Okhla Village, Okhla Bus Terminal, Jamia Nagar Police Station, Delhi electrol Office
+gate|Okhla Vihar|3|Abdul Fazal Enclave, Hari Kothi Road, Jamla Nagar Police Station, Delhi Electoral Office
+gate|Jamia Millia Islamia|1|Jamia Millia Islamia University, Tikona park, noor Nagar, Gaffar Manzil, Jamia Community Centre
+gate|Jamia Millia Islamia|2|Batla House, Zakir Nagar, Joga Bai, Jauhar Bagh, Okhla Village
+gate|Sukhdev Vihar|1|Fortis Escorts Hospital(IPD & Emergency), Ishwar Nagar, Sarai Jullena, Zakir Bagh, New Friends Colony, Taimoor Nagar, Maharani bagh, Sukhdev Vihar, Masihgarh, Hazi Colony
+gate|Sukhdev Vihar|2|Ishwar Nagar, Sarai Jullena, Zakir Bagh, New Friends Colony, Taimoor Nagar, Maharani bagh, Fortis Escorts Hospital(OPD), Sukhdev Vihar, Masihgarh, Hazi Colony
+gate|Sukhdev Vihar|3|Holy Family Hospital, Jamia Millia Islamia University, Jauhar Marg, The Ardee School
+gate|Sukhdev Vihar|4|Fortis Escorts Hospital(OPD), Don Bosco Technical Institute (I.T.I.), Dev Samaj Modren School, Sukhdev Vihar
+gate|Okhla NSIC|1|NSIC, Okhla Phase III, Okhla Railway Station, Shambhu Dayal Bagh
+gate|Okhla NSIC|2|NSIC Exhibition Complex, Lotus Temple, Kalkaji Mandir
+gate|Nehru Enclave|1|Chirag Enclave, Pamposh Enclave, Kalkaji, Veer Savarkar Govt. Sarvodaya Kanya Vidyalaya, Eros Intercontinental, C R Park, Devika Tower
+gate|Nehru Enclave|2|Paras Cinema, Nehru Place Market, Kalkaji Extension, JIMS Kalkaji, Bhairav Mandir, Kalkaji Police Station, Modi Tower
+gate|Nehru Enclave|4|Chirag Enclave, Pamposh Enclave, Kalkaji, Veer Savarkar Govt. Sarvodaya Kanya Vidyalaya, Eros Intercontinental, C R Park, Devika Tower
+gate|Greater Kailash|1|Masjid Moth DDA Flats, BSES Office
+gate|Greater Kailash|2|Pumposh Enclave, TCIL Building, CR Park, Greater Kailash Enclave 1, Greater Kailash Enclave 2
+gate|Chirag Delhi|1|Chirag Nursery, Swami Nagar, Panchsheel Enclave
+gate|Chirag Delhi|3|Jahapanah City Forest, Chirag Delhi Gaon, DDA Flat Masjid Moth Phase-1, DDA Flat Masjid Moth Phase-2
+gate|Panchsheel Park|1|Max Hospital, R. M. Vats Marg, Savitri Nagar, Panchsheel Park, Sadhna Enclave, MCD Colony
+gate|Panchsheel Park|2|R. M. Vats Marg, Savitri Nagar, Panchsheel Park, Sadhna Enclave, MCD Colony
+gate|Panchsheel Park|3|Government school
+gate|Panchsheel Park|4|NA
+gate|IIT|1|Sarvapriya Vihar, Max Hospital, Malviya Nagar Market, Indian Institute of Technology Delhi, SDA Market
+gate|IIT|2|Laxman Public School, Police Colony, Ring Road
+gate|IIT|3|RBI Colony, Mayfair Garden, Hauz Khas Market, Shahpur Jat
+gate|IIT|4|Ring Road, Kalu sarai, Sarvapriya Vihar, Ayurvedic Panchkarm Hospital, IIT Delhi
+gate|R. K. Puram|1|Africa Avenue Road, R K Puram Sector-3, R K Khanna Tennis Stadium, DDA Sports Complex Ground, Gamal Abdel Nasser Marg
+gate|R. K. Puram|4|IIT Hostels, Ber Sarai, Rose Garden, Indian Institute of Technology Delhi
+gate|Munirka|1|CPWD colony, Vivekanand Marg
+gate|Munirka|2|Jain Mandir, Munirka Market, Capital Court, DDA Market, RTO office Vasant Vihar, Vasant Vihar Police Station, DTC Depot Vasant Vihar, CPWD Colony
+gate|Vasant Vihar|1|Gurudwara, Munirka Marg, Embassy Of Togo, Vasant Lok Market, Jaypee Vasant Continental Hotel, PVR Priya Cinema, Holy Angels Hospital, CBI Colony
+gate|Vasant Vihar|4|Munirka Marg, Vasant Vihar F Block, Jharkhand Bhawan, Mizoram Bhawan, Embassy of EI Salvador, Meghalaya House
+gate|Shankar Vihar|1|Mahipalpur Residential Area, Armyn Public School Shankar Vihar, Shankar Vihar Army Residential Area
+gate|Shankar Vihar|2|Mahipalpur Residential Area, Army Public School Shankar Vihar, Shankar Vihar Army Residential Area
+gate|Terminal 1-IGI Airport|1|Mehram Nagar West, Dhaula Kuan
+gate|Terminal 1-IGI Airport|2|T-1 Parking, Mehram Nagar East, Domestic Departures, Sanatan Dharm Mandir, Dr. Bheemrao Ambedkar School
+gate|Terminal 1-IGI Airport|3|Domestic Arrivals, Domestic Airport Police Station
+gate|Sadar Bazar Cantonment|1|Prhaladpur Village, Air Force Museum, Air Force Cricket Ground, Institute of Aerospace Safety, Shri Krishan Hanuman Mandir, Pinto Park, Sekhon Vihar
+gate|Sadar Bazar Cantonment|2|Dhruv Auditorium, Shekhawati Lines Park, Kendriya Vidyalaya Sadar Bazaar
+gate|Sadar Bazar Cantonment|3|Prhaladpur Village, Air Force Museum, Air Force Cricket Ground, Institute of Aerospace Safety, Shri Krishan Hanuman Mandir, Pinto Park, Sekhon Vihar
+gate|Palam|1|Mahavir Enclave Part-2, Dwarika Sec-1, Bhagat Chandra Hospital, Manglapuri Bus Terminal, Maharaja Agrasen Hospital.
+gate|Palam|2|Puran Nagar, Raj Nagar, Palam Colony, Palam Railway Station, Divya Prastha Hospital, Sadh Nagar, Palam Village, Dada Dev Mandir, Police Station Palam
+gate|Dashrathpuri|1|Vijay Enclave, Dwarikapuri, Dashrathpuri, MTNL Office, Sevati Devi Memorial Vidya Mandir, Dada Dev Matri Avam Shishu Chikitsalaya, Nasirpur Village, Vaishali Colony, Dabri Extention, Durg Park, Pocket-8, Govt. Senior Secondary School, Dwarika Sec. -1A (Nasirpur)
+gate|Dashrathpuri|2|"Mahavir Enclave, Bhagat Chandra Hospital, Sulabh International, ""Museum of Toilet "", DDA Shopping Complex (Vardhaman Plaza)"
+gate|Dashrathpuri|3|Vijay Enclave, Dwarikapuri, Dashrathpuri, MTNL Office, Sevati Devi Memorial Vidya Mandir, Dada Dev Matri Avam Shishu Chikitsalaya, Nasirpur Village, Vaishali Colony, Dabri Extention, Durg Park, Pocket-8, Govt. Senior Secondary School, Dwarika Sec. -1A (Nasirpur)
+gate|Dabri Mor - Janakpuri South|1|Pankha Road, Arya Hospital, Dabri Police Station, Janakpuri C-1, C-3, C-4
+gate|Dabri Mor - Janakpuri South|2|Janakpuri C-2, Kendriya Vidyalaya C-2, BSES Office, Sumermal Jain Public School.
+gate|Dabri Mor - Janakpuri South|3|Mata Chanan Devi Hospital
+gate|Nangli|1|Ranaji Enclave, Sainik Enclave
+gate|Nangli|2|Nangli Sakrawati, Arjun Park, Anand Vihar, Indira Park
+gate|Najafgarh|1|Govt. Dispensary, Furniture Market, Kalyani Hospital
+gate|Najafgarh|2|Delhi Gate, Najafgarh Market, Chawla Bus Stand
+gate|Najafgarh|3|Jyoti Memorial Hospital, Tura Mandi, SDM Office

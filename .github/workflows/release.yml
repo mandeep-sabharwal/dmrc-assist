@@ -1,0 +1,44 @@
+name: Build and release APK
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Android build tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y aapt apksigner zipalign dalvik-exchange android-sdk-platform-23
+
+      - name: Restore signing key
+        env:
+          KEYSTORE_B64: ${{ secrets.KEYSTORE_B64 }}
+        run: |
+          if [ -z "$KEYSTORE_B64" ]; then
+            echo "::error::The KEYSTORE_B64 secret is not set"
+            exit 1
+          fi
+          echo "$KEYSTORE_B64" | base64 -d -i > "$RUNNER_TEMP/signing.keystore"
+
+      - name: Build
+        run: KEYSTORE="$RUNNER_TEMP/signing.keystore" bash build.sh
+
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VERSION=$(grep -oP '(?<=--version-name )\S+' build.sh)
+          TAG="v$VERSION"
+          if gh release view "$TAG" > /dev/null 2>&1; then
+            gh release upload "$TAG" dist/DMRCAssist.apk --clobber
+          else
+            gh release create "$TAG" dist/DMRCAssist.apk --target "$GITHUB_SHA" \
+              --title "DMRC Assist $VERSION" --notes "Android 5.0 and above."
+          fi
